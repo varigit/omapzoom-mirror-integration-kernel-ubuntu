@@ -89,7 +89,7 @@ typedef struct OMAPLFB_FBINFO_TAG
 	IMG_SYS_PHYADDR     sSysAddr;
 	IMG_CPU_VIRTADDR    sCPUVAddr;
 	PVRSRV_PIXEL_FORMAT ePixelFormat;
-
+	int                 iFBId;
 }OMAPLFB_FBINFO;
 
 typedef struct OMAPLFB_DEVINFO_TAG

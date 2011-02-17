@@ -482,6 +482,187 @@ static OMAP_ERROR DisableLFBEventNotification(OMAPLFB_DEVINFO *psDevInfo)
 }
 
 /*
+ * Extracts the framebuffer data from the kernel driver
+ * in: psDevInfo
+ */
+static OMAP_ERROR ReInitDev(OMAPLFB_DEVINFO *psDevInfo)
+{
+	struct fb_info *psLINFBInfo;
+	OMAPLFB_FBINFO *psPVRFBInfo = &psDevInfo->sFBInfo;
+	unsigned long FBSize;
+	int buffers_available;
+	int fb_idx;
+
+	fb_idx = psPVRFBInfo->iFBId;
+
+	/* Check if the framebuffer index to use is valid */
+	if (fb_idx < 0 || fb_idx >= num_registered_fb)
+	{
+		ERROR_PRINTK("Framebuffer index %i out of range, "
+			"only %i available", fb_idx, num_registered_fb);
+		return OMAP_ERROR_INVALID_DEVICE;
+	}
+
+	/* Get the framebuffer from the kernel */
+	if (!registered_fb[fb_idx])
+	{
+		ERROR_PRINTK("Framebuffer index %i is null", fb_idx);
+		return OMAP_ERROR_INVALID_DEVICE;
+	}
+
+	psLINFBInfo = registered_fb[fb_idx];
+
+	/* Check the framebuffer width and height are valid */
+	if(psLINFBInfo->var.xres <= 0 || psLINFBInfo->var.yres <= 0)
+	{
+		ERROR_PRINTK("Framebuffer %i has an invalid state, "
+			"width and height are %u,%u", fb_idx,
+			psLINFBInfo->var.xres, psLINFBInfo->var.yres);
+		return OMAP_ERROR_INVALID_DEVICE;
+	}
+
+	/* Configure framebuffer for flipping and desired bpp */
+	psLINFBInfo->var.yres_virtual = psLINFBInfo->var.yres *
+		MAX_BUFFERS_FLIPPING;
+
+	if(DESIRED_BPP != 0){
+		psLINFBInfo->var.bits_per_pixel = DESIRED_BPP;
+		if(DESIRED_BPP == 16){
+			psLINFBInfo->var.red.offset     = 11;
+			psLINFBInfo->var.red.length     = 5;
+			psLINFBInfo->var.green.offset   = 5;
+			psLINFBInfo->var.green.length   = 6;
+			psLINFBInfo->var.blue.offset    = 0;
+			psLINFBInfo->var.blue.length    = 5;
+			psLINFBInfo->var.transp.offset  = 0;
+			psLINFBInfo->var.transp.length  = 0;
+		}
+		else if(DESIRED_BPP == 32)
+		{
+			psLINFBInfo->var.red.offset     = 16;
+			psLINFBInfo->var.red.length     = 8;
+			psLINFBInfo->var.green.offset   = 8;
+			psLINFBInfo->var.green.length   = 8;
+			psLINFBInfo->var.blue.offset    = 0;
+			psLINFBInfo->var.blue.length    = 8;
+			psLINFBInfo->var.transp.offset  = 0;
+			psLINFBInfo->var.transp.length  = 0;
+		}
+		else
+			WARNING_PRINTK("Unknown bits per pixel format %i",
+				DESIRED_BPP);
+	}
+	acquire_console_sem();
+	psLINFBInfo->var.activate = FB_ACTIVATE_FORCE;
+	fb_set_var(psLINFBInfo, &psLINFBInfo->var);
+	buffers_available =
+		psLINFBInfo->var.yres_virtual / psLINFBInfo->var.yres;
+
+	if(buffers_available <= 1)
+	{
+		/*
+		 * Flipping is not supported, return the framebuffer to
+		 * its original state
+		 */
+		psLINFBInfo->var.yres_virtual = psLINFBInfo->var.yres;
+		psLINFBInfo->var.activate = FB_ACTIVATE_FORCE;
+		fb_set_var(psLINFBInfo, &psLINFBInfo->var);
+		buffers_available = 1;
+	}
+	psDevInfo->sDisplayInfo.ui32MaxSwapChainBuffers = buffers_available;
+
+	/* Extract the needed data from the framebuffer structures */
+	FBSize = (psLINFBInfo->screen_size) != 0 ?
+		psLINFBInfo->screen_size : psLINFBInfo->fix.smem_len;
+	DEBUG_PRINTK("Re-initializing FB info");
+	DEBUG_PRINTK("Framebuffer index %d information:", fb_idx);
+	DEBUG_PRINTK("*Physical address: 0x%lx",
+		psLINFBInfo->fix.smem_start);
+	DEBUG_PRINTK("*Virtual address: 0x%lx",
+		(unsigned long)psLINFBInfo->screen_base);
+	DEBUG_PRINTK("*Size (bytes): %lu",FBSize);
+	DEBUG_PRINTK("*Width, height: %u,%u",
+		psLINFBInfo->var.xres, psLINFBInfo->var.yres);
+	DEBUG_PRINTK("*Virtual width, height: %u,%u",
+		psLINFBInfo->var.xres_virtual, psLINFBInfo->var.yres_virtual);
+	DEBUG_PRINTK("*Rotation: %u", psLINFBInfo->var.rotate);
+	DEBUG_PRINTK("*Stride (bytes): %u",
+		(unsigned int)psLINFBInfo->fix.line_length);
+
+	psPVRFBInfo->sSysAddr.uiAddr = psLINFBInfo->fix.smem_start;
+	psPVRFBInfo->sCPUVAddr = psLINFBInfo->screen_base;
+	psPVRFBInfo->ulWidth = psLINFBInfo->var.xres;
+	psPVRFBInfo->ulHeight = psLINFBInfo->var.yres;
+	psPVRFBInfo->ulByteStride = psLINFBInfo->fix.line_length;
+	psPVRFBInfo->ulFBSize = FBSize;
+	psPVRFBInfo->ulBufferSize =
+		psPVRFBInfo->ulHeight * psPVRFBInfo->ulByteStride;
+	/* Get physical display size for DPI calculation */
+	if (psLINFBInfo->var.width < 0 || psLINFBInfo->var.height < 0) {
+		psDevInfo->sDisplayInfo.ui32PhysicalWidthmm = 0;
+		psDevInfo->sDisplayInfo.ui32PhysicalHeightmm = 0;
+	} else {
+		psDevInfo->sDisplayInfo.ui32PhysicalWidthmm =
+			psLINFBInfo->var.width;
+		psDevInfo->sDisplayInfo.ui32PhysicalHeightmm =
+			psLINFBInfo->var.height;
+	}
+
+	/* XXX: Page aligning with 16bpp causes the
+	 * position of framebuffer address to look in the wrong place.
+	 */
+	psPVRFBInfo->ulRoundedBufferSize =
+			OMAPLFB_PAGE_ROUNDUP(psPVRFBInfo->ulBufferSize);
+
+	psDevInfo->sFBInfo.sSysAddr.uiAddr = psPVRFBInfo->sSysAddr.uiAddr;
+	psDevInfo->sFBInfo.sCPUVAddr = psPVRFBInfo->sCPUVAddr;
+
+	/* Get the current bits per pixel configured in the framebuffer */
+	DEBUG_PRINTK("*Bits per pixel: %d", psLINFBInfo->var.bits_per_pixel);
+	if(psLINFBInfo->var.bits_per_pixel == 16)
+	{
+		if((psLINFBInfo->var.red.length == 5) &&
+			(psLINFBInfo->var.green.length == 6) &&
+			(psLINFBInfo->var.blue.length == 5) &&
+			(psLINFBInfo->var.red.offset == 11) &&
+			(psLINFBInfo->var.green.offset == 5) &&
+			(psLINFBInfo->var.blue.offset == 0) &&
+			(psLINFBInfo->var.red.msb_right == 0))
+		{
+			DEBUG_PRINTK("*Format: RGB565");
+			psPVRFBInfo->ePixelFormat = PVRSRV_PIXEL_FORMAT_RGB565;
+		}
+		else
+			WARNING_PRINTK("*Format: Unknown framebuffer"
+				" format");
+	}
+	else if(psLINFBInfo->var.bits_per_pixel == 32)
+	{
+		if((psLINFBInfo->var.red.length == 8) &&
+			(psLINFBInfo->var.green.length == 8) &&
+			(psLINFBInfo->var.blue.length == 8) &&
+			(psLINFBInfo->var.red.offset == 16) &&
+			(psLINFBInfo->var.green.offset == 8) &&
+			(psLINFBInfo->var.blue.offset == 0) &&
+			(psLINFBInfo->var.red.msb_right == 0))
+		{
+			psPVRFBInfo->ePixelFormat =
+				PVRSRV_PIXEL_FORMAT_ARGB8888;
+			DEBUG_PRINTK("*Format: ARGB8888");
+		}
+		else
+			WARNING_PRINTK("*Format: Unknown framebuffer"
+				"format");
+	}
+	else
+		WARNING_PRINTK("*Format: Unknown framebuffer format");
+
+	release_console_sem();
+	return OMAP_OK;
+}
+
+
+/*
  * Opens the display.
  * in: ui32DeviceID, phDevice
  * out: psSystemBufferSyncData
@@ -509,6 +690,26 @@ static PVRSRV_ERROR OpenDCDevice(IMG_UINT32 ui32DeviceID,
 			(int)ui32DeviceID);
 		return 1;
 	}
+
+	ReInitDev(psDevInfo);
+
+	psDevInfo->sDisplayFormat.pixelformat =
+		psDevInfo->sFBInfo.ePixelFormat;
+	psDevInfo->sDisplayDim.ui32Width =
+		(IMG_UINT32)psDevInfo->sFBInfo.ulWidth;
+	psDevInfo->sDisplayDim.ui32Height =
+		(IMG_UINT32)psDevInfo->sFBInfo.ulHeight;
+	psDevInfo->sDisplayDim.ui32ByteStride =
+		(IMG_UINT32)psDevInfo->sFBInfo.ulByteStride;
+	psDevInfo->sSystemBuffer.sSysAddr =
+		psDevInfo->sFBInfo.sSysAddr;
+	psDevInfo->sSystemBuffer.sCPUVAddr =
+		psDevInfo->sFBInfo.sCPUVAddr;
+	psDevInfo->sSystemBuffer.ulBufferSize =
+		psDevInfo->sFBInfo.ulRoundedBufferSize;
+	DEBUG_PRINTK("Buffers available: %u (%lu bytes per buffer)",
+		psDevInfo->sDisplayInfo.ui32MaxSwapChainBuffers,
+		psDevInfo->sFBInfo.ulBufferSize);
 
 	psDevInfo->sSystemBuffer.psSyncData = psSystemBufferSyncData;
 	if ( UnBlankDisplay(psDevInfo) != OMAP_OK)
@@ -1658,6 +1859,8 @@ static OMAP_ERROR InitDev(OMAPLFB_DEVINFO *psDevInfo, int fb_idx)
 		psDevInfo->sDisplayInfo.ui32PhysicalHeightmm =
 			psLINFBInfo->var.height;
 	}
+
+	psPVRFBInfo->iFBId = fb_idx;
 
 	/* XXX: Page aligning with 16bpp causes the
 	 * position of framebuffer address to look in the wrong place.
