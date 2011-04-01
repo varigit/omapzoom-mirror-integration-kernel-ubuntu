@@ -44,9 +44,7 @@
 #define SGX_OCP_REGS_ENABLED
 #endif
 
-#if defined(LDM_PLATFORM) && !defined(SUPPORT_DRI_DRM)
 extern struct platform_device *gpsPVRLDMDev;
-#endif
 
 SYS_DATA* gpsSysData = (SYS_DATA*)IMG_NULL;
 SYS_DATA  gsSysData;
