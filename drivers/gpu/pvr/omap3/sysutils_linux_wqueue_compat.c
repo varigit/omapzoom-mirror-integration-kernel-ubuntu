@@ -77,24 +77,20 @@ static IMG_VOID PowerLockUnwrap(SYS_SPECIFIC_DATA *psSysSpecData)
 	}
 }
 
-PVRSRV_ERROR SysPowerLockWrap(IMG_VOID)
+PVRSRV_ERROR SysPowerLockWrap(SYS_DATA *psSysData)
 {
-	SYS_DATA	*psSysData;
+	SYS_SPECIFIC_DATA *psSysSpecData = (SYS_SPECIFIC_DATA *) psSysData->pvSysSpecificData;
 
-	SysAcquireData(&psSysData);
-
-	PowerLockWrap(psSysData->pvSysSpecificData);
+	PowerLockWrap(psSysSpecData);
 
 	return PVRSRV_OK;
 }
 
-IMG_VOID SysPowerLockUnwrap(IMG_VOID)
+IMG_VOID SysPowerLockUnwrap(SYS_DATA *psSysData)
 {
-	SYS_DATA	*psSysData;
+	SYS_SPECIFIC_DATA *psSysSpecData = (SYS_SPECIFIC_DATA *) psSysData->pvSysSpecificData;
 
-	SysAcquireData(&psSysData);
-
-	PowerLockUnwrap(psSysData->pvSysSpecificData);
+	PowerLockUnwrap(psSysSpecData);
 }
 
 IMG_BOOL WrapSystemPowerChange(SYS_SPECIFIC_DATA *psSysSpecData)
