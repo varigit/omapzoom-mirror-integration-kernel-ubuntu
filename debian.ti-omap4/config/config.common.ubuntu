@@ -1,7 +1,7 @@
 #
 # Automatically generated make config: don't edit
 # Linux kernel version: 2.6.35.7
-# Thu Mar 24 11:24:35 2011
+# Fri Apr  1 14:09:45 2011
 #
 CONFIG_ARM=y
 CONFIG_HAVE_PWM=y
@@ -139,7 +139,8 @@ CONFIG_HAVE_CLK=y
 # GCOV-based kernel profiling
 #
 # CONFIG_GCOV_KERNEL is not set
-# CONFIG_SLOW_WORK is not set
+CONFIG_SLOW_WORK=y
+# CONFIG_SLOW_WORK_DEBUG is not set
 CONFIG_HAVE_GENERIC_DMA_COHERENT=y
 CONFIG_SLABINFO=y
 CONFIG_RT_MUTEXES=y
@@ -1085,6 +1086,7 @@ CONFIG_I2C_BOARDINFO=y
 CONFIG_I2C_COMPAT=y
 CONFIG_I2C_CHARDEV=y
 CONFIG_I2C_HELPER_AUTO=y
+CONFIG_I2C_ALGOBIT=y
 
 #
 # I2C Hardware Bus support
@@ -1452,6 +1454,10 @@ CONFIG_TILER_OMAP=y
 #
 # Graphics support
 #
+CONFIG_DRM=y
+# CONFIG_DRM_MGA is not set
+# CONFIG_DRM_VIA is not set
+# CONFIG_DRM_SAVAGE is not set
 CONFIG_SGX540=y
 # CONFIG_VIRTUAL_DISPLAY_SUPPORT is not set
 # CONFIG_SGX_REV110 is not set
@@ -1973,6 +1979,7 @@ CONFIG_ANDROID_TIMED_GPIO=y
 CONFIG_ANDROID_LOW_MEMORY_KILLER=y
 # CONFIG_POHMELFS is not set
 # CONFIG_LINE6_USB is not set
+# CONFIG_DRM_NOUVEAU is not set
 # CONFIG_FB_UDL is not set
 
 #
