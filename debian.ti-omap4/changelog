@@ -1,3 +1,11 @@
+linux-ti-omap4 (2.6.35-990.2) maverick; urgency=low
+
+ -- Sebastien JAN <s-jan@ti.com>  Wed, 06 Apr 2011 14:53:57 +0200
+
+linux-ti-omap4 (2.6.35-990.1) maverick; urgency=low
+
+ -- Sebastien JAN <s-jan@ti.com>  Wed, 06 Apr 2011 14:53:57 +0200
+
 linux-ti-omap4 (2.6.35-990.0) maverick; urgency=low
 
 
