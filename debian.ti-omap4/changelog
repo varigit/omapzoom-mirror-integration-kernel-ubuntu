@@ -1,3 +1,41 @@
+linux-ti-omap4 (2.6.35-990.3) maverick; urgency=low
+
+  [ Sebastien Jan ]
+
+  * SAUCE: smsc95xx: Add module parameter to override MAC address
+  * Config: uplevel with DRM/SGX/panda support
+
+  [ Upstream Kernel Changes ]
+
+  * tiler: avoid lock-ups due to unmapped DMM entries
+  * omap:dss: expose API to get edid
+  * omap:dss: add hotplug notify events
+  * omap:dss:hdmi: support checking/setting timings
+  * omap:dss: printk should have \n
+  * omap:dss: add default get/check timings functions
+  * omap:dss: add is_detected() driver API
+  * omap:dss:hdmi: tame hdmi driver
+  * drm: psuedocolor support for ARGB modes
+  * drm platform multi-device support
+  * fbops support for framebuffers with alpha channel
+  * omap_gpu drm display driver
+  * pvr: support to register as a plugin for omap_gpu drm driver
+  * pvr: restrict visibility of DC devices to corresponding drm_device
+    instance
+  * setup multiple drm devices
+  * special hack for android
+  * omap:dss: don't enable alphablender on omap4
+  * fix number of omap_vout resources
+  * omap4: pandaboard: add defconfig for OMAP4 PandaBoard
+  * omap_gpu: fix for NPE
+  * move omap_gpu configuration to board file
+  * Support of multiple sync objects of SGXSubmitTransferKM
+  * arm: omap4: pandaboard: turn on PHY reference clock at init
+  * omap_gpu: mmap support for manual update displays
+  * sdp4430: change display configuration
+
+ -- Sebastien JAN <s-jan@ti.com>  Fri, 08 Apr 2011 15:52:33 +0200
+
 linux-ti-omap4 (2.6.35-990.2) maverick; urgency=low
 
  -- Sebastien JAN <s-jan@ti.com>  Wed, 06 Apr 2011 14:53:57 +0200
