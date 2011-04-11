@@ -1,3 +1,12 @@
+linux-ti-omap4 (2.6.35-990.4) maverick; urgency=low
+
+  [ Sebastien Jan ]
+
+  * DSI: TAAL: performance optimization for auto update
+  * Revert "DSS2: Taal: Remove forced auto update scheme"
+
+ -- Nicolas Dechesne <n-dechesne@ti.com>  Mon, 11 Apr 2011 15:52:33 +0200
+
 linux-ti-omap4 (2.6.35-990.3) maverick; urgency=low
 
   [ Sebastien Jan ]
