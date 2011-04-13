@@ -1,3 +1,11 @@
+linux-ti-omap4 (2.6.35-990.5) maverick; urgency=low
+
+  [ Nicolas Dechesne ]
+
+  * Config: Disable Android Paranoid network option
+
+ -- Nicolas Dechesne <n-dechesne@ti.com>  Tue, 12 Apr 2011 13:20:28 +0200
+
 linux-ti-omap4 (2.6.35-990.4) maverick; urgency=low
 
   [ Sebastien Jan ]
