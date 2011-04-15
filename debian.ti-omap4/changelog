@@ -1,3 +1,11 @@
+linux-ti-omap4 (2.6.35-990.7) maverick; urgency=low
+
+  [ Nicolas Dechesne ]
+
+  * Config: Blaze/SDP default to LCD and HDMI for DRM display config
+
+ -- Nicolas Dechesne <n-dechesne@ti.com>  Fri, 15 Apr 2011 18:45:45 +0200
+
 linux-ti-omap4 (2.6.35-990.6) maverick; urgency=low
 
   [ Nicolas Dechesne ]
