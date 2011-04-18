@@ -1,3 +1,16 @@
+linux-ti-omap4 (2.6.35-990.8) maverick; urgency=low
+
+  [ Nicolas Dechesne ]
+
+  * Config: Added support for profiling
+
+  [ Upstream Kernel Changes ]
+
+  * Prototyping of decimation based on Lajos Molnar's work.
+  * OMAP4: DSS: Add check for setting x_inc & y_inc
+
+ -- Nicolas Dechesne <n-dechesne@ti.com>  Tue, 19 Apr 2011 10:00:21 +0200
+
 linux-ti-omap4 (2.6.35-990.7) maverick; urgency=low
 
   [ Nicolas Dechesne ]
