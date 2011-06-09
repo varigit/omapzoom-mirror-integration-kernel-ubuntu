@@ -1,3 +1,12 @@
+linux-ti-omap4 (2.6.35-991.5+sgx+1glp2) maverick; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * Add PVR2DUnmapFromDev / PVR2DRemapToDev (v5)
+  * OMAP4: SGX: fix race condition for HDMI at boot
+
+ -- Sebastien JAN <s-jan@ti.com>  Thu, 09 Jun 2011 19:24:15 +0200
+
 linux-ti-omap4 (2.6.35-991.5) maverick; urgency=low
 
   [ Upstream Kernel Changes ]
