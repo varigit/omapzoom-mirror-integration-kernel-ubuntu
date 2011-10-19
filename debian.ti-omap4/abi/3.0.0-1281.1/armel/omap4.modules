@@ -108,6 +108,7 @@ binfmt_aout
 block2mtd
 blowfish
 bluetooth
+bnep
 bonding
 bpa10x
 bpqether
@@ -446,6 +447,7 @@ hid-tmff
 hid-topseed
 hid-twinhan
 hid-zpff
+hidp
 hmc5843
 hostap
 hp4x
@@ -970,6 +972,7 @@ realtek
 redboot
 reed_solomon
 reiserfs
+rfcomm
 rfd_ftl
 rfkill
 rio500
