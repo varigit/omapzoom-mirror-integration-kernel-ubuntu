@@ -1,3 +1,13 @@
+linux-ti-omap4 (3.0.0-1281.3) oneiric; urgency=low
+
+  [ Xavier Boudet ]
+
+  * Revert "DISPC: hack to support HDMI with multiple displays"
+  * OMAPDSS: HDMI: fix returned HDMI pixel clock
+  * Ubuntu-3.0.0-1281.3
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 20 Oct 2011 13:39:45 +0200
+
 linux-ti-omap4 (3.0.0-1281.2) oneiric; urgency=low
 
   [ Xavier Boudet ]
