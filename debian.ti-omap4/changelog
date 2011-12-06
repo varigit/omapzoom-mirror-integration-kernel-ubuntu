@@ -1,3 +1,14 @@
+linux-ti-omap4 (2.6.35-993.4) maverick; urgency=low
+
+  * Change tiler_mmap from uncached to writecombine
+  * Android alarm driver coding error
+  * OMAP: TILER: Fix dereference of freed memory
+  * ARM_ERRATA_727915: updated errata patch for arm_errata_727915
+  * Align outer_clean_all and outer_flush_all support with last version
+  * Revert "SGX-KM: Support full cache ops on large buffers"
+
+ -- Xavier Boudet <x-boudet@ti.com>  Tue, 06 Dec 2011 15:13:23 +0100
+
 linux-ti-omap4 (2.6.35-993.3) maverick; urgency=low
 
   [ Upstream Kernel Changes ]
