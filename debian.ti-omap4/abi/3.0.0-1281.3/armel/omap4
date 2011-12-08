@@ -4142,7 +4142,6 @@ EXPORT_SYMBOL vmlinux 0x6d59d810	abe_write_event_generator
 EXPORT_SYMBOL vmlinux 0x6d601603	netif_stacked_transfer_operstate
 EXPORT_SYMBOL vmlinux 0x6d662533	_find_first_bit_le
 EXPORT_SYMBOL vmlinux 0x6d6cbadc	rb_last
-EXPORT_SYMBOL vmlinux 0x6d7723a8	ipu_pm_get_handle
 EXPORT_SYMBOL vmlinux 0x6d780173	down_read_trylock
 EXPORT_SYMBOL vmlinux 0x6d87d2e1	omap_abe_write_gain
 EXPORT_SYMBOL vmlinux 0x6de6e720	__generic_block_fiemap
@@ -5051,6 +5050,7 @@ EXPORT_SYMBOL vmlinux 0xa5bb5cec	skb_free_datagram
 EXPORT_SYMBOL vmlinux 0xa5cef8ad	release_resource
 EXPORT_SYMBOL vmlinux 0xa5d2049b	drm_encoder_init
 EXPORT_SYMBOL vmlinux 0xa5d7a1b6	address_space_init_once
+EXPORT_SYMBOL vmlinux 0xa5f42e9a	ipu_pm_get_handle
 EXPORT_SYMBOL vmlinux 0xa5f86a90	v4l2_ctrl_activate
 EXPORT_SYMBOL vmlinux 0xa60cf337	keyring_clear
 EXPORT_SYMBOL vmlinux 0xa61733ff	drm_mode_remove
@@ -6597,7 +6597,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x05fb14e5	__wake_up_locked_key
 EXPORT_SYMBOL_GPL vmlinux 0x0603467b	usbnet_pause_rx
 EXPORT_SYMBOL_GPL vmlinux 0x0604743c	dma_get_required_mask
 EXPORT_SYMBOL_GPL vmlinux 0x0619ca8a	getboottime
-EXPORT_SYMBOL_GPL vmlinux 0x062c818f	omap_dm_timer_set_match
 EXPORT_SYMBOL_GPL vmlinux 0x064d77bf	btree_geo32
 EXPORT_SYMBOL_GPL vmlinux 0x064db9a5	mark_mounts_for_expiry
 EXPORT_SYMBOL_GPL vmlinux 0x065994f1	xdr_encode_opaque_fixed
@@ -6628,7 +6627,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x0928f99f	inet_csk_reqsk_queue_prune
 EXPORT_SYMBOL_GPL vmlinux 0x096dfcae	snd_soc_cnew
 EXPORT_SYMBOL_GPL vmlinux 0x09761520	bus_find_device_by_name
 EXPORT_SYMBOL_GPL vmlinux 0x0987aad9	usb_unlink_urb
-EXPORT_SYMBOL_GPL vmlinux 0x098a95a6	omap_dm_timer_set_prescaler
 EXPORT_SYMBOL_GPL vmlinux 0x09d3411d	device_wakeup_enable
 EXPORT_SYMBOL_GPL vmlinux 0x09f2bcc8	videobuf_queue_to_vaddr
 EXPORT_SYMBOL_GPL vmlinux 0x0a014d9e	skcipher_geniv_init
@@ -6757,6 +6755,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x17ce645d	locks_end_grace
 EXPORT_SYMBOL_GPL vmlinux 0x1828c324	usb_lock_device_for_reset
 EXPORT_SYMBOL_GPL vmlinux 0x1853653c	btree_alloc
 EXPORT_SYMBOL_GPL vmlinux 0x18722318	usb_set_interface
+EXPORT_SYMBOL_GPL vmlinux 0x18858106	omap_dm_timer_get_irq
 EXPORT_SYMBOL_GPL vmlinux 0x18c989df	__module_address
 EXPORT_SYMBOL_GPL vmlinux 0x18cc50c8	iommu_get
 EXPORT_SYMBOL_GPL vmlinux 0x18e5e030	__inet_lookup_listener
@@ -6840,9 +6839,9 @@ EXPORT_SYMBOL_GPL vmlinux 0x1fdcabbe	drm_class_device_register
 EXPORT_SYMBOL_GPL vmlinux 0x1ff75f27	pm_runtime_forbid
 EXPORT_SYMBOL_GPL vmlinux 0x1ffae68a	__fsnotify_parent
 EXPORT_SYMBOL_GPL vmlinux 0x20114b44	snd_soc_pm_ops
-EXPORT_SYMBOL_GPL vmlinux 0x20117eda	omap_dm_timer_get_fclk
 EXPORT_SYMBOL_GPL vmlinux 0x20268397	__pm_runtime_resume
 EXPORT_SYMBOL_GPL vmlinux 0x202cb1d6	kallsyms_on_each_symbol
+EXPORT_SYMBOL_GPL vmlinux 0x204822b8	omap_dm_timer_disable
 EXPORT_SYMBOL_GPL vmlinux 0x207412de	add_mtd_blktrans_dev
 EXPORT_SYMBOL_GPL vmlinux 0x208fbe26	dm_get_rq_mapinfo
 EXPORT_SYMBOL_GPL vmlinux 0x20bc3470	orderly_poweroff
@@ -6972,6 +6971,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x2f2d454d	svc_unreg_xprt_class
 EXPORT_SYMBOL_GPL vmlinux 0x2f2f7ae3	cgroup_unload_subsys
 EXPORT_SYMBOL_GPL vmlinux 0x2f3ea9fe	__inet_twsk_hashdance
 EXPORT_SYMBOL_GPL vmlinux 0x2fcd9e17	dpm_resume_noirq
+EXPORT_SYMBOL_GPL vmlinux 0x2fcda9aa	omap_dm_timer_set_prescaler
 EXPORT_SYMBOL_GPL vmlinux 0x307f7776	timecompare_offset
 EXPORT_SYMBOL_GPL vmlinux 0x30a4ddb7	__blkdev_driver_ioctl
 EXPORT_SYMBOL_GPL vmlinux 0x30a4f4ca	bstr_printf
@@ -6988,6 +6988,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x31a89d59	rpc_debug
 EXPORT_SYMBOL_GPL vmlinux 0x31c72a73	scsi_eh_ready_devs
 EXPORT_SYMBOL_GPL vmlinux 0x31dc57d9	xattr_getsecurity
 EXPORT_SYMBOL_GPL vmlinux 0x31fca495	ubi_leb_unmap
+EXPORT_SYMBOL_GPL vmlinux 0x32057175	omap_dm_timer_set_match
 EXPORT_SYMBOL_GPL vmlinux 0x3207b648	svc_addsock
 EXPORT_SYMBOL_GPL vmlinux 0x321289f4	get_mtd_device
 EXPORT_SYMBOL_GPL vmlinux 0x3217e7af	adp5520_unregister_notifier
@@ -7054,7 +7055,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x3831a4f2	abe_dsp_pm_get
 EXPORT_SYMBOL_GPL vmlinux 0x38a630d7	led_trigger_event
 EXPORT_SYMBOL_GPL vmlinux 0x38a9c2c7	input_ff_effect_from_user
 EXPORT_SYMBOL_GPL vmlinux 0x38b8a153	task_blkio_cgroup
-EXPORT_SYMBOL_GPL vmlinux 0x39a84c7b	omap_dm_timer_set_pwm
 EXPORT_SYMBOL_GPL vmlinux 0x39e15e5f	trace_nowake_buffer_unlock_commit
 EXPORT_SYMBOL_GPL vmlinux 0x3a05dc19	usb_altnum_to_altsetting
 EXPORT_SYMBOL_GPL vmlinux 0x3a26ed11	sched_clock
@@ -7063,7 +7063,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x3a3d6252	snd_soc_get_volsw
 EXPORT_SYMBOL_GPL vmlinux 0x3a49a06c	__sock_recv_ts_and_drops
 EXPORT_SYMBOL_GPL vmlinux 0x3a746f01	smp_call_function_any
 EXPORT_SYMBOL_GPL vmlinux 0x3a77a2f7	i2c_new_device
-EXPORT_SYMBOL_GPL vmlinux 0x3a9a5a81	omap_dm_timer_write_counter
 EXPORT_SYMBOL_GPL vmlinux 0x3abdfc2c	__init_kthread_worker
 EXPORT_SYMBOL_GPL vmlinux 0x3acdf325	twl4030_audio_enable_resource
 EXPORT_SYMBOL_GPL vmlinux 0x3ad3e00b	usb_scuttle_anchored_urbs
@@ -7094,7 +7093,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x3db91586	scatterwalk_done
 EXPORT_SYMBOL_GPL vmlinux 0x3dc916b6	crypto_fl_tab
 EXPORT_SYMBOL_GPL vmlinux 0x3dd4d3a7	bprintf
 EXPORT_SYMBOL_GPL vmlinux 0x3de7c15d	usb_bus_list_lock
-EXPORT_SYMBOL_GPL vmlinux 0x3de97956	omap_dm_timer_read_status
 EXPORT_SYMBOL_GPL vmlinux 0x3ded6707	blk_trace_setup
 EXPORT_SYMBOL_GPL vmlinux 0x3e1fd868	btree_remove
 EXPORT_SYMBOL_GPL vmlinux 0x3e40370a	crypto_find_alg
@@ -7195,7 +7193,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x495edca9	led_classdev_resume
 EXPORT_SYMBOL_GPL vmlinux 0x4982a57f	probe_kernel_write
 EXPORT_SYMBOL_GPL vmlinux 0x499043d3	crypto_init_queue
 EXPORT_SYMBOL_GPL vmlinux 0x499d20d8	set_task_ioprio
-EXPORT_SYMBOL_GPL vmlinux 0x49a40e02	omap_dm_timer_stop
 EXPORT_SYMBOL_GPL vmlinux 0x49a5275a	__pm_runtime_disable
 EXPORT_SYMBOL_GPL vmlinux 0x49e6fb30	unregister_timer_hook
 EXPORT_SYMBOL_GPL vmlinux 0x4a09a820	fat_scan
@@ -7239,6 +7236,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x4f08c72e	xprt_alloc
 EXPORT_SYMBOL_GPL vmlinux 0x4f45504a	system_freezable_wq
 EXPORT_SYMBOL_GPL vmlinux 0x4f81a51e	dev_forward_skb
 EXPORT_SYMBOL_GPL vmlinux 0x4fb06170	hwspin_lock_free
+EXPORT_SYMBOL_GPL vmlinux 0x4fc2c27e	omap_dm_timer_set_source
 EXPORT_SYMBOL_GPL vmlinux 0x4ff1ca2c	blkio_subsys
 EXPORT_SYMBOL_GPL vmlinux 0x4ff5992a	i2c_lock_adapter
 EXPORT_SYMBOL_GPL vmlinux 0x5007ee40	cache_unregister
@@ -7279,7 +7277,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x53d5e603	klist_iter_init_node
 EXPORT_SYMBOL_GPL vmlinux 0x53e0e124	fat_alloc_new_dir
 EXPORT_SYMBOL_GPL vmlinux 0x541bd60a	irq_work_run
 EXPORT_SYMBOL_GPL vmlinux 0x541d3930	usb_hcd_link_urb_to_ep
-EXPORT_SYMBOL_GPL vmlinux 0x542bf83c	omap_dm_timer_trigger
 EXPORT_SYMBOL_GPL vmlinux 0x5442dc96	snd_soc_add_platform_controls
 EXPORT_SYMBOL_GPL vmlinux 0x54450013	abe_dsp_shutdown
 EXPORT_SYMBOL_GPL vmlinux 0x5460c8d8	fsnotify_get_cookie
@@ -7311,7 +7308,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x56b63670	lzo1x_1_compress
 EXPORT_SYMBOL_GPL vmlinux 0x56bfed8b	ftrace_event_reg
 EXPORT_SYMBOL_GPL vmlinux 0x56dc12d2	btree_geo64
 EXPORT_SYMBOL_GPL vmlinux 0x56e75d47	klist_node_attached
-EXPORT_SYMBOL_GPL vmlinux 0x57342554	omap_dm_timer_set_load
 EXPORT_SYMBOL_GPL vmlinux 0x57461038	__wake_up_locked
 EXPORT_SYMBOL_GPL vmlinux 0x575f7a57	crypto_enqueue_request
 EXPORT_SYMBOL_GPL vmlinux 0x577f48b2	fat_remove_entries
@@ -7372,7 +7368,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x5ea06f36	xdr_init_decode
 EXPORT_SYMBOL_GPL vmlinux 0x5ee24ee0	register_net_sysctl_table
 EXPORT_SYMBOL_GPL vmlinux 0x5f4a36eb	flush_kthread_work
 EXPORT_SYMBOL_GPL vmlinux 0x5f597957	driver_remove_file
-EXPORT_SYMBOL_GPL vmlinux 0x5f5c0703	omap_dm_timer_set_int_enable
 EXPORT_SYMBOL_GPL vmlinux 0x5faa9794	crypto_rng_type
 EXPORT_SYMBOL_GPL vmlinux 0x5fb7e207	hid_destroy_device
 EXPORT_SYMBOL_GPL vmlinux 0x5fbc7d77	tcp_reno_cong_avoid
@@ -7396,6 +7391,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x610c0055	crypto_register_alg
 EXPORT_SYMBOL_GPL vmlinux 0x616266a6	rpc_get_mount
 EXPORT_SYMBOL_GPL vmlinux 0x61634f05	lock_flocks
 EXPORT_SYMBOL_GPL vmlinux 0x61647fa8	irq_work_queue
+EXPORT_SYMBOL_GPL vmlinux 0x61ba812b	omap_dm_timer_set_int_enable
 EXPORT_SYMBOL_GPL vmlinux 0x61e898d6	rpc_delay
 EXPORT_SYMBOL_GPL vmlinux 0x6220cfc6	devres_add
 EXPORT_SYMBOL_GPL vmlinux 0x624a6406	hwrng_register
@@ -7529,6 +7525,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x7202673a	regulator_get_mode
 EXPORT_SYMBOL_GPL vmlinux 0x72300a94	btree_destroy
 EXPORT_SYMBOL_GPL vmlinux 0x72348dc0	rt_mutex_lock
 EXPORT_SYMBOL_GPL vmlinux 0x723732f8	register_ftrace_event
+EXPORT_SYMBOL_GPL vmlinux 0x7261dc69	omap_dm_timer_start
 EXPORT_SYMBOL_GPL vmlinux 0x7267db00	hwrng_unregister
 EXPORT_SYMBOL_GPL vmlinux 0x726ca87d	regulator_register
 EXPORT_SYMBOL_GPL vmlinux 0x72741f25	trace_vbprintk
@@ -7540,7 +7537,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x736af245	xprt_free
 EXPORT_SYMBOL_GPL vmlinux 0x737d9b3e	v4l2_device_set_name
 EXPORT_SYMBOL_GPL vmlinux 0x73a3cc7d	mnt_clone_write
 EXPORT_SYMBOL_GPL vmlinux 0x7422bfc5	ipc_register_notifier
-EXPORT_SYMBOL_GPL vmlinux 0x74280aea	omap_dm_timer_request
 EXPORT_SYMBOL_GPL vmlinux 0x74579834	inet_hashinfo_init
 EXPORT_SYMBOL_GPL vmlinux 0x74954462	timecounter_read
 EXPORT_SYMBOL_GPL vmlinux 0x74abdafa	task_handoff_register
@@ -7549,7 +7545,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x74c307ce	gss_mech_register
 EXPORT_SYMBOL_GPL vmlinux 0x74ea8069	pcap_to_irq
 EXPORT_SYMBOL_GPL vmlinux 0x74ff898e	unregister_net_sysctl_table
 EXPORT_SYMBOL_GPL vmlinux 0x7504b7cf	twl6040_hs_jack_detect
-EXPORT_SYMBOL_GPL vmlinux 0x7507ec41	omap_dm_timer_set_source
 EXPORT_SYMBOL_GPL vmlinux 0x7522f3ba	irq_modify_status
 EXPORT_SYMBOL_GPL vmlinux 0x7562d8b7	unregister_hw_breakpoint
 EXPORT_SYMBOL_GPL vmlinux 0x757255e8	snd_soc_dapm_put_volsw
@@ -7558,8 +7553,10 @@ EXPORT_SYMBOL_GPL vmlinux 0x75c8a11c	inet_twdr_twkill_work
 EXPORT_SYMBOL_GPL vmlinux 0x75e701fc	xdr_inline_pages
 EXPORT_SYMBOL_GPL vmlinux 0x75e8f3c3	crypto_register_notifier
 EXPORT_SYMBOL_GPL vmlinux 0x761188fd	dpm_suspend_noirq
+EXPORT_SYMBOL_GPL vmlinux 0x7628b44c	omap_dm_timer_write_counter
 EXPORT_SYMBOL_GPL vmlinux 0x7639b586	snd_soc_dapm_info_pin_switch
 EXPORT_SYMBOL_GPL vmlinux 0x763a8031	blkiocg_update_completion_stats
+EXPORT_SYMBOL_GPL vmlinux 0x763beda0	omap_dm_timer_enable
 EXPORT_SYMBOL_GPL vmlinux 0x76478bf5	led_trigger_register_simple
 EXPORT_SYMBOL_GPL vmlinux 0x764cb630	rpc_print_iostats
 EXPORT_SYMBOL_GPL vmlinux 0x764fdc9d	blk_lld_busy
@@ -7604,6 +7601,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x7abc5bcd	usb_hcd_map_urb_for_dma
 EXPORT_SYMBOL_GPL vmlinux 0x7acbf645	da903x_unregister_notifier
 EXPORT_SYMBOL_GPL vmlinux 0x7ae2e36d	ubi_is_mapped
 EXPORT_SYMBOL_GPL vmlinux 0x7aeaa01b	crypto_mod_put
+EXPORT_SYMBOL_GPL vmlinux 0x7b731219	omap_dm_timer_stop
 EXPORT_SYMBOL_GPL vmlinux 0x7b896de6	usb_kill_anchored_urbs
 EXPORT_SYMBOL_GPL vmlinux 0x7b9e28df	videobuf_queue_cancel
 EXPORT_SYMBOL_GPL vmlinux 0x7b9ece69	da903x_update
@@ -7747,6 +7745,7 @@ EXPORT_SYMBOL_GPL vmlinux 0x8cceb0a3	find_vpid
 EXPORT_SYMBOL_GPL vmlinux 0x8cef0554	single_open_net
 EXPORT_SYMBOL_GPL vmlinux 0x8d1a827e	svcauth_gss_register_pseudoflavor
 EXPORT_SYMBOL_GPL vmlinux 0x8d22ec34	videobuf_queue_core_init
+EXPORT_SYMBOL_GPL vmlinux 0x8d36a05f	omap_dm_timer_get_fclk
 EXPORT_SYMBOL_GPL vmlinux 0x8d522714	__rcu_read_lock
 EXPORT_SYMBOL_GPL vmlinux 0x8dc56771	tun_get_socket
 EXPORT_SYMBOL_GPL vmlinux 0x8e0e334b	debugfs_create_bool
@@ -7763,7 +7762,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x8f7424f5	user_describe
 EXPORT_SYMBOL_GPL vmlinux 0x8f784e32	cpu_bit_bitmap
 EXPORT_SYMBOL_GPL vmlinux 0x8f92f2d3	ring_buffer_read_prepare
 EXPORT_SYMBOL_GPL vmlinux 0x8fce9280	scsi_flush_work
-EXPORT_SYMBOL_GPL vmlinux 0x8fd2012e	omap_dm_timer_enable
 EXPORT_SYMBOL_GPL vmlinux 0x8fd9cfe2	device_init_wakeup
 EXPORT_SYMBOL_GPL vmlinux 0x9012b7c0	ubi_do_get_device_info
 EXPORT_SYMBOL_GPL vmlinux 0x9017ea07	__netpoll_cleanup
@@ -7822,7 +7820,6 @@ EXPORT_SYMBOL_GPL vmlinux 0x9621299b	da903x_reads
 EXPORT_SYMBOL_GPL vmlinux 0x9621849f	ring_buffer_event_data
 EXPORT_SYMBOL_GPL vmlinux 0x96325cc9	i2c_new_probed_device
 EXPORT_SYMBOL_GPL vmlinux 0x9685aeb9	vfs_kern_mount
-EXPORT_SYMBOL_GPL vmlinux 0x9686698f	omap_dm_timer_set_load_start
 EXPORT_SYMBOL_GPL vmlinux 0x96877ac4	locks_start_grace
 EXPORT_SYMBOL_GPL vmlinux 0x968abc1e	fat_build_inode
 EXPORT_SYMBOL_GPL vmlinux 0x9698a4cd	dm_set_device_limits
@@ -7907,6 +7904,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xa042f5cc	usb_stor_transparent_scsi_command
 EXPORT_SYMBOL_GPL vmlinux 0xa068eb52	tracepoint_iter_next
 EXPORT_SYMBOL_GPL vmlinux 0xa0aba019	rtc_irq_set_state
 EXPORT_SYMBOL_GPL vmlinux 0xa0bb8328	tcp_reno_min_cwnd
+EXPORT_SYMBOL_GPL vmlinux 0xa0bdbea2	omap_dm_timer_request
 EXPORT_SYMBOL_GPL vmlinux 0xa0c31d28	class_dev_iter_exit
 EXPORT_SYMBOL_GPL vmlinux 0xa0debec8	ring_buffer_entries_cpu
 EXPORT_SYMBOL_GPL vmlinux 0xa0e82e66	usb_get_status
@@ -7956,6 +7954,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xa5f51055	inet6_csk_addr2sockaddr
 EXPORT_SYMBOL_GPL vmlinux 0xa621a449	simple_attr_read
 EXPORT_SYMBOL_GPL vmlinux 0xa63cc543	sysfs_create_files
 EXPORT_SYMBOL_GPL vmlinux 0xa67e3ec0	svc_exit_thread
+EXPORT_SYMBOL_GPL vmlinux 0xa6a5b4e1	omap_dm_timer_trigger
 EXPORT_SYMBOL_GPL vmlinux 0xa70d865c	platform_device_register
 EXPORT_SYMBOL_GPL vmlinux 0xa70d8820	invalidate_inode_pages2_range
 EXPORT_SYMBOL_GPL vmlinux 0xa719c978	shash_ahash_finup
@@ -7975,7 +7974,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xa8d6be19	rtnl_put_cacheinfo
 EXPORT_SYMBOL_GPL vmlinux 0xa8e37cfa	disk_check_events
 EXPORT_SYMBOL_GPL vmlinux 0xa8f59416	gpio_direction_output
 EXPORT_SYMBOL_GPL vmlinux 0xa8f5d703	crypto_init_spawn
-EXPORT_SYMBOL_GPL vmlinux 0xa900a632	omap_dm_timer_free
 EXPORT_SYMBOL_GPL vmlinux 0xa90865d2	usb_deregister_dev
 EXPORT_SYMBOL_GPL vmlinux 0xa9092e1d	hid_dump_device
 EXPORT_SYMBOL_GPL vmlinux 0xa92dc48b	usb_stor_CB_reset
@@ -8006,6 +8004,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xabad404e	nf_register_afinfo
 EXPORT_SYMBOL_GPL vmlinux 0xabae7180	posix_timers_register_clock
 EXPORT_SYMBOL_GPL vmlinux 0xabd9ec78	netdev_rx_handler_register
 EXPORT_SYMBOL_GPL vmlinux 0xabec9694	pcap_adc_async
+EXPORT_SYMBOL_GPL vmlinux 0xabf6bbb6	omap_dm_timer_set_pwm
 EXPORT_SYMBOL_GPL vmlinux 0xac124061	usb_interrupt_msg
 EXPORT_SYMBOL_GPL vmlinux 0xac31fd17	synchronize_srcu_expedited
 EXPORT_SYMBOL_GPL vmlinux 0xac7761e1	iommu_vunmap
@@ -8196,6 +8195,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xc2f4b426	blkiocg_add_blkio_group
 EXPORT_SYMBOL_GPL vmlinux 0xc31bbcd3	eventfd_fget
 EXPORT_SYMBOL_GPL vmlinux 0xc33b8b84	n_tty_inherit_ops
 EXPORT_SYMBOL_GPL vmlinux 0xc33d4c31	rt_mutex_trylock
+EXPORT_SYMBOL_GPL vmlinux 0xc33ff74c	omap_dm_timer_free
 EXPORT_SYMBOL_GPL vmlinux 0xc34a65c9	regulator_count_voltages
 EXPORT_SYMBOL_GPL vmlinux 0xc34efe27	snmp_fold_field
 EXPORT_SYMBOL_GPL vmlinux 0xc3584339	__atomic_notifier_call_chain
@@ -8213,7 +8213,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xc471c67a	twl4030_audio_disable_resource
 EXPORT_SYMBOL_GPL vmlinux 0xc491ae2e	system_wq
 EXPORT_SYMBOL_GPL vmlinux 0xc492083c	__pm_relax
 EXPORT_SYMBOL_GPL vmlinux 0xc4922cde	__wake_up_sync_key
-EXPORT_SYMBOL_GPL vmlinux 0xc49f3b43	omap_dm_timer_request_specific
 EXPORT_SYMBOL_GPL vmlinux 0xc4d354e2	driver_for_each_device
 EXPORT_SYMBOL_GPL vmlinux 0xc4e5e948	blk_end_request_err
 EXPORT_SYMBOL_GPL vmlinux 0xc4e77af8	rdev_get_id
@@ -8222,6 +8221,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xc520401e	nfs_commit_free
 EXPORT_SYMBOL_GPL vmlinux 0xc546b85d	sysfs_notify_dirent
 EXPORT_SYMBOL_GPL vmlinux 0xc565441a	adp5520_clr_bits
 EXPORT_SYMBOL_GPL vmlinux 0xc5db75dc	device_set_wakeup_enable
+EXPORT_SYMBOL_GPL vmlinux 0xc600dea0	omap_dm_timer_set_load_start
 EXPORT_SYMBOL_GPL vmlinux 0xc60f75ec	__ftrace_vprintk
 EXPORT_SYMBOL_GPL vmlinux 0xc69f5c05	crypto_aes_set_key
 EXPORT_SYMBOL_GPL vmlinux 0xc6c29825	scsi_queue_work
@@ -8287,6 +8287,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xce06583b	i2c_for_each_dev
 EXPORT_SYMBOL_GPL vmlinux 0xce284bb4	wakeup_source_register
 EXPORT_SYMBOL_GPL vmlinux 0xce4760d9	snd_soc_get_volsw_2r
 EXPORT_SYMBOL_GPL vmlinux 0xce5517f3	device_rename
+EXPORT_SYMBOL_GPL vmlinux 0xce61accd	omap_dm_timer_set_load
 EXPORT_SYMBOL_GPL vmlinux 0xce6a9d9a	trace_current_buffer_discard_commit
 EXPORT_SYMBOL_GPL vmlinux 0xcebd3703	v4l2_int_ioctl_0
 EXPORT_SYMBOL_GPL vmlinux 0xcec08e54	__class_register
@@ -8342,6 +8343,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xd48da5ec	rpcauth_unregister
 EXPORT_SYMBOL_GPL vmlinux 0xd49da048	omap_vout_new_window
 EXPORT_SYMBOL_GPL vmlinux 0xd4a077b6	rpcauth_init_cred
 EXPORT_SYMBOL_GPL vmlinux 0xd4cf5301	crypto_grab_aead
+EXPORT_SYMBOL_GPL vmlinux 0xd4d1771d	omap_dm_timer_read_counter
 EXPORT_SYMBOL_GPL vmlinux 0xd537c197	hwspin_lock_request
 EXPORT_SYMBOL_GPL vmlinux 0xd53da4e3	omap_dm_timers_active
 EXPORT_SYMBOL_GPL vmlinux 0xd560e58f	xdr_read_pages
@@ -8379,7 +8381,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xd8edc523	gss_pseudoflavor_to_service
 EXPORT_SYMBOL_GPL vmlinux 0xd9011db2	hidinput_find_field
 EXPORT_SYMBOL_GPL vmlinux 0xd92c6d41	crypto_ahash_finup
 EXPORT_SYMBOL_GPL vmlinux 0xd93e76a6	kbd_table
-EXPORT_SYMBOL_GPL vmlinux 0xd95ffc0b	omap_dm_timer_start
 EXPORT_SYMBOL_GPL vmlinux 0xd96c19e4	snd_soc_put_volsw
 EXPORT_SYMBOL_GPL vmlinux 0xd97368d7	xdr_skb_read_bits
 EXPORT_SYMBOL_GPL vmlinux 0xd97a78b6	snd_soc_info_volsw_2r
@@ -8388,7 +8389,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xd97cf1fb	sdio_claim_irq
 EXPORT_SYMBOL_GPL vmlinux 0xd9a9715d	usb_get_intf
 EXPORT_SYMBOL_GPL vmlinux 0xd9befdee	snd_soc_put_volsw_2r_sx
 EXPORT_SYMBOL_GPL vmlinux 0xd9e66d7e	xprt_release_xprt
-EXPORT_SYMBOL_GPL vmlinux 0xd9feb9c4	omap_dm_timer_read_counter
 EXPORT_SYMBOL_GPL vmlinux 0xda062f06	nfs_commit_clear_lock
 EXPORT_SYMBOL_GPL vmlinux 0xda0e10ab	klist_init
 EXPORT_SYMBOL_GPL vmlinux 0xda1be8e1	async_synchronize_cookie_domain
@@ -8398,9 +8398,9 @@ EXPORT_SYMBOL_GPL vmlinux 0xda807cdb	sk_setup_caps
 EXPORT_SYMBOL_GPL vmlinux 0xda8d3dae	usb_find_interface
 EXPORT_SYMBOL_GPL vmlinux 0xdac5646e	__put_net
 EXPORT_SYMBOL_GPL vmlinux 0xdadfa607	regulator_list_voltage
-EXPORT_SYMBOL_GPL vmlinux 0xdaeddd35	omap_dm_timer_get_irq
 EXPORT_SYMBOL_GPL vmlinux 0xdaf2089f	__clocksource_updatefreq_scale
 EXPORT_SYMBOL_GPL vmlinux 0xdaf4dfb3	fb_mode_option
+EXPORT_SYMBOL_GPL vmlinux 0xdb03d7c1	omap_dm_timer_request_specific
 EXPORT_SYMBOL_GPL vmlinux 0xdb04cacc	tracepoint_probe_unregister_noupdate
 EXPORT_SYMBOL_GPL vmlinux 0xdb0c7fae	nfs_init_commit
 EXPORT_SYMBOL_GPL vmlinux 0xdb274e52	monotonic_to_bootbased
@@ -8491,7 +8491,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xe4f37bc0	usbnet_start_xmit
 EXPORT_SYMBOL_GPL vmlinux 0xe506b48a	iommu_set_da_range
 EXPORT_SYMBOL_GPL vmlinux 0xe510f6c1	dev_change_net_namespace
 EXPORT_SYMBOL_GPL vmlinux 0xe519259b	btree_update
-EXPORT_SYMBOL_GPL vmlinux 0xe5606cb2	omap_dm_timer_disable
 EXPORT_SYMBOL_GPL vmlinux 0xe58ca371	spi_bus_type
 EXPORT_SYMBOL_GPL vmlinux 0xe5919cb1	xdr_encode_opaque
 EXPORT_SYMBOL_GPL vmlinux 0xe5a2ba33	atomic_notifier_chain_register
@@ -8629,6 +8628,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xf3b93a97	cgroup_lock_is_held
 EXPORT_SYMBOL_GPL vmlinux 0xf3d8a941	sdio_enable_func
 EXPORT_SYMBOL_GPL vmlinux 0xf3fe2c85	v4l2_event_alloc
 EXPORT_SYMBOL_GPL vmlinux 0xf41cd795	ir_raw_event_store_with_filter
+EXPORT_SYMBOL_GPL vmlinux 0xf4437cd0	omap_dm_timer_write_status
 EXPORT_SYMBOL_GPL vmlinux 0xf4505077	ring_buffer_empty
 EXPORT_SYMBOL_GPL vmlinux 0xf45f62c2	crypto_nivaead_type
 EXPORT_SYMBOL_GPL vmlinux 0xf4706343	usb_enable_autosuspend
@@ -8693,6 +8693,7 @@ EXPORT_SYMBOL_GPL vmlinux 0xf9d1164c	rpc_free
 EXPORT_SYMBOL_GPL vmlinux 0xf9ea941f	rpc_mkpipe
 EXPORT_SYMBOL_GPL vmlinux 0xf9f3c2b7	crypto_spawn_tfm
 EXPORT_SYMBOL_GPL vmlinux 0xfa012fe7	tracepoint_probe_register
+EXPORT_SYMBOL_GPL vmlinux 0xfa12b8c5	omap_dm_timer_read_status
 EXPORT_SYMBOL_GPL vmlinux 0xfa1eb910	unregister_syscore_ops
 EXPORT_SYMBOL_GPL vmlinux 0xfa5acdb9	__pm_runtime_idle
 EXPORT_SYMBOL_GPL vmlinux 0xfa652ad7	__blocking_notifier_call_chain
@@ -8725,7 +8726,6 @@ EXPORT_SYMBOL_GPL vmlinux 0xfe2c66ec	v4l2_event_dequeue
 EXPORT_SYMBOL_GPL vmlinux 0xfe2e39b0	nfs_initiate_read
 EXPORT_SYMBOL_GPL vmlinux 0xfe5b5116	snd_soc_info_enum_ext
 EXPORT_SYMBOL_GPL vmlinux 0xfe5c15e5	v4l2_fh_exit
-EXPORT_SYMBOL_GPL vmlinux 0xfe95ae0b	omap_dm_timer_write_status
 EXPORT_SYMBOL_GPL vmlinux 0xfe990052	gpio_free
 EXPORT_SYMBOL_GPL vmlinux 0xfec7d4f4	regulator_set_current_limit
 EXPORT_SYMBOL_GPL vmlinux 0xfed11ed1	usb_mon_deregister

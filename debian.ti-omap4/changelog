@@ -1,3 +1,22 @@
+linux-ti-omap4 (3.0.0-1281.4) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * arch/arm/mach-omap2/smartreflex.c: add missing error-handling code
+  * ARM: Panda: Add smartreflex call in panda board config
+  * Blaze: Call smartreflex enable in the blaze board file
+  * OMAP2+: dmtimer: add device names to flck nodes
+  * OMAP4: hwmod data: add dmtimer version information
+  * OMAP1: dmtimer: conversion to platform devices
+  * OMAP2+: dmtimer: convert to platform devices
+  * OMAP: dmtimer: platform driver
+  * dmtimer: switch-over to platform device driver
+  * OMAP: dmtimer: pm_runtime support
+  * OMAP: dmtimer: add timeout to low-level routines
+  * OMAP: dmtimer: use mutex instead of spinlock
+
+ -- Sebastien JAN <s-jan@ti.com>  Thu, 08 Dec 2011 17:46:35 +0100
+
 linux-ti-omap4 (3.0.0-1281.3) oneiric; urgency=low
 
   [ Xavier Boudet ]
