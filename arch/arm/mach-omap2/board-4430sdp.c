@@ -1072,7 +1072,8 @@ static void __init omap_4430sdp_init(void)
 		pr_err("Keypad initialization failed: %d\n", status);
 
 	omap_4430sdp_display_init();
-	omap_enable_smartreflex_on_init();
+	if (cpu_is_omap443x())
+		omap_enable_smartreflex_on_init();
 }
 
 static void __init omap_4430sdp_map_io(void)
