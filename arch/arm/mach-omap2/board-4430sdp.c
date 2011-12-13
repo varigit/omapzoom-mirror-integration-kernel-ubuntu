@@ -440,6 +440,12 @@ static struct platform_device omap_vwlan_device = {
 	},
 };
 
+static struct regulator_consumer_supply sdp4430_cam2_supply[] = {
+	{
+		.supply = "cam2pwr",
+	},
+};
+
 static int omap4_twl6030_hsmmc_late_init(struct device *dev)
 {
 	int ret = 0;
@@ -518,6 +524,25 @@ static struct regulator_init_data sdp4430_vaux2 = {
 	.consumer_supplies	= sdp4430_vaux2_supply,
 };
 
+static struct regulator_init_data sdp4430_vaux3 = {
+	.constraints = {
+		.min_uV			= 1000000,
+		.max_uV			= 3000000,
+		.apply_uV		= true,
+		.valid_modes_mask	= REGULATOR_MODE_NORMAL
+					| REGULATOR_MODE_STANDBY,
+		.valid_ops_mask	 = REGULATOR_CHANGE_VOLTAGE
+					| REGULATOR_CHANGE_MODE
+					| REGULATOR_CHANGE_STATUS,
+		.state_mem = {
+			.enabled	= false,
+			.disabled	= true,
+		},
+	},
+	.num_consumer_supplies = 1,
+	.consumer_supplies = sdp4430_cam2_supply,
+};
+
 static struct regulator_init_data sdp4430_vusim = {
 	.constraints = {
 		.min_uV			= 1200000,
@@ -567,6 +592,7 @@ static struct twl4030_platform_data sdp4430_twldata = {
 	.vcxio		= &sdp4430_vcxio,
 	.vaux1		= &sdp4430_vaux1,
 	.vaux2		= &sdp4430_vaux2,
+	.vaux3		= &sdp4430_vaux3,
 	.audio		= &twl6040_audio,
 };
 
