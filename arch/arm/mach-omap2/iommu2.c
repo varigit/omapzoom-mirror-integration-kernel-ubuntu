@@ -20,7 +20,7 @@
 
 #include <plat/iommu.h>
 #include <plat/omap_device.h>
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 #include <plat/omap-pm.h>
 #endif
 
@@ -69,7 +69,7 @@
 	 ((pgsz) == MMU_CAM_PGSZ_64K) ? 0xffff0000 :	\
 	 ((pgsz) == MMU_CAM_PGSZ_4K)  ? 0xfffff000 : 0)
 
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 struct pm_qos_request_list *pm_iommu1_handle;
 #define PM_IOMMU1_SDMA_LAT_CONSTRAINT	400
 #define PM_IOMMU1_NO_LAT_CONSTRAINT	-1
@@ -112,7 +112,7 @@ static int omap2_iommu_enable(struct iommu *obj)
 	if (!IS_ALIGNED(pa, SZ_16K))
 		return -EINVAL;
 
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 	if (!strcmp(obj->name, "ducati")) {
 		ret = omap_pm_set_max_sdma_lat(&pm_iommu1_handle,
 				PM_IOMMU1_SDMA_LAT_CONSTRAINT);
@@ -173,7 +173,7 @@ static void omap2_iommu_disable(struct iommu *obj)
 	if (omap_device_shutdown(obj->pdev))
 		dev_err(obj->dev, "%s err 0x%x\n", __func__, ret);
 
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 	if (!strcmp(obj->name, "ducati")) {
 		int status1 = omap_pm_set_max_sdma_lat(&pm_iommu1_handle,
 					PM_IOMMU1_NO_LAT_CONSTRAINT);

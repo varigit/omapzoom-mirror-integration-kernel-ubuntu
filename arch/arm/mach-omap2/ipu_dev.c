@@ -115,7 +115,7 @@ inline int ipu_pm_module_set_rate(unsigned rsrc,
 		} else
 			dp = pd[target].dev;
 	}
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 	ret = omap_device_set_rate(pd[rsrc].dev, dp, rate);
 #endif
 	if (ret)
@@ -136,14 +136,14 @@ inline int ipu_pm_module_set_latency(unsigned rsrc,
 	pd = ipupm_get_plat_data();
 
 	if (target_rsrc == IPU_PM_MPU) {
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 		ret = omap_pm_set_max_mpu_wakeup_lat(&pd[rsrc].qos_request,
 						     latency);
 #endif
 		if (ret)
 			goto err_ret;
 	} else if (target_rsrc == IPU_PM_CORE) {
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 		ret = omap_pm_set_max_sdma_lat(&pd[rsrc].qos_request,
 					       latency);
 #endif
@@ -160,7 +160,7 @@ inline int ipu_pm_module_set_latency(unsigned rsrc,
 				pd[target].oh_name);
 			ret = -EINVAL;
 		} else {
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 			ret = omap_pm_set_max_dev_wakeup_lat(pd[rsrc].dev,
 							     pd[target].dev,
 							     latency);
@@ -189,7 +189,7 @@ inline int ipu_pm_module_set_bandwidth(unsigned rsrc,
 			pd[target_rsrc].oh_name);
 		ret = -EINVAL;
 	} else {
-#ifdef CONFIG_OMAP_PM
+#ifdef CONFIG_PM
 		struct device *dp;
 		dp = omap2_get_l3_device();
 		ret = omap_pm_set_min_bus_tput(dp,
