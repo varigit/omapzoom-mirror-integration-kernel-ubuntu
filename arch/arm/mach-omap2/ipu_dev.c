@@ -115,9 +115,9 @@ inline int ipu_pm_module_set_rate(unsigned rsrc,
 		} else
 			dp = pd[target].dev;
 	}
-#ifdef CONFIG_PM
-	ret = omap_device_set_rate(pd[rsrc].dev, dp, rate);
-#endif
+//#ifdef CONFIG_PM
+//	ret = omap_device_set_rate(pd[rsrc].dev, dp, rate);
+//#endif
 	if (ret)
 		pr_err("device set rate failed %s", pd[target_rsrc].oh_name);
 err_ret:
