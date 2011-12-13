@@ -3231,6 +3231,7 @@ static struct omap_hwmod omap44xx_ipu_hwmod = {
  * external images sensor pixel data processor
  */
 
+/*
 static struct omap_hwmod_class_sysconfig omap44xx_iss_sysc = {
 	.rev_offs	= 0x0000,
 	.sysc_offs	= 0x0010,
@@ -3241,10 +3242,11 @@ static struct omap_hwmod_class_sysconfig omap44xx_iss_sysc = {
 			   MSTANDBY_SMART | MSTANDBY_SMART_WKUP),
 	.sysc_fields	= &omap_hwmod_sysc_type2,
 };
+*/
 
 static struct omap_hwmod_class omap44xx_iss_hwmod_class = {
 	.name	= "iss",
-	.sysc	= &omap44xx_iss_sysc,
+	/* .sysc	= &omap44xx_iss_sysc,*/
 };
 
 /* iss */
