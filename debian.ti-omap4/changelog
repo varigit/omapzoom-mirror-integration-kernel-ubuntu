@@ -1,3 +1,21 @@
+linux-ti-omap4 (3.0.0-1281.6) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * Revert "omap4: remoteproc: return proper status for status and stop"
+  * Revert "omap4: hwmod: enable sysc to reset iss/fdif"
+  * syslink: ipu_pm: enable optional clock for iss
+  * syslink: ipu_pm: update deprecated CONFIG_OMAP_PM
+  * syslink: ipu_dev: remove omap_device_set_rate obsolete function
+  * omap:mach-omap2-change board-4430sdp for regulators
+  * omap4: hwmod: enable iss
+  * syslink: devh - call rproc_stop if IOMMUCLOSE is received
+  * TWL6030:Regulator: enable/disable Vaux3 LDO in syslink
+  * syslink: ipu_pm: remove gptimer 9 as requestable
+  * iss: switch clockdomain to SW managed
+
+ -- Sebastien JAN <s-jan@ti.com>  Mon, 19 Dec 2011 14:04:19 +0100
+
 linux-ti-omap4 (3.0.0-1281.5) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
