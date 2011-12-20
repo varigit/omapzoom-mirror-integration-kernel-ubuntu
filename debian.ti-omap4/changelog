@@ -1,3 +1,56 @@
+linux-ti-omap4 (3.1.0-1282.6) oneiric; urgency=low
+
+  [ Sebastien Jan ]
+
+  * Config: uplevel config for Camera and CMA
+
+  [ Upstream Kernel Changes ]
+
+  * Revert "omap4: remoteproc: return proper status for status and stop"
+  * Revert "omap4: hwmod: enable sysc to reset iss/fdif"
+  * fix unitialized return in blaze touchscreen
+  * OMAP: DRM: fixing header name
+  * scripts/package/builddeb: Support cross-building
+  * ASoC: OMAP: HDMI: Prevent DSS module from going idle when playing audio
+  * re enable dss ownership of hdmi clock for now
+  * omap hwmod get complaints for timeouts
+  * dss protect hdmi panel enable path with dss rpm
+  * asoc sdp4430 remove slash from aux fm
+  * musb protect mode store with rpm
+  * OMAP4: clockdomain: Switch ISS to SW managed
+  * TWL6030: Add mapping for auxiliary regs
+  * mfd: twl6040: Fix wrong TWL6040_GPO3 bitfield value
+  * v4l: Introduce sensor operation for getting interface configuration
+  * OMAP4: hwmod: Include CSI2A and CSIPHY1 memory sections
+  * OMAP4: Add base addresses for ISS
+  * v4l: Add support for omap4iss driver
+  * v4l: Add support for ov5640 sensor
+  * v4l: Add support for ov5650 sensor
+  * arm: omap4430sdp: Add support for omap4iss camera
+  * arm: omap4panda: Add support for omap4iss camera
+  * arm: Add support for CMA for omap4iss driver
+  * config enable omap4 camera
+  * Memory hotplug is a logic for making pages unused in the specified
+  * This commit introduces alloc_contig_freed_pages() function
+  * This commit adds the alloc_contig_range() function which tries
+  * The MIGRATE_CMA migration type has two main characteristics:
+  * This commit changes various functions that change pages and
+  * The Contiguous Memory Allocator is a set of helper functions for DMA
+  * The Contiguous Memory Allocator is a set of helper functions for DMA
+  * This patch is an example how device private CMA area can be activated.
+  * debug cam mem alloc
+  * omap4iss backport change vb2 dma api
+  * workaround cma highmem broken
+  * syslink: ipu_pm: enable optional clock for iss
+  * syslink: ipu_pm: update deprecated CONFIG_OMAP_PM
+  * syslink: ipu_dev: remove omap_device_set_rate obsolete function
+  * omap:mach-omap2-change board-4430sdp for regulators
+  * syslink: devh - call rproc_stop if IOMMUCLOSE is received
+  * TWL6030:Regulator: enable/disable Vaux3 LDO in syslink
+  * syslink: ipu_pm: remove gptimer 9 as requestable
+
+ -- Sebastien JAN <s-jan@ti.com>  Tue, 20 Dec 2011 17:10:23 +0100
+
 linux-ti-omap4 (3.1.0-1282.5) oneiric; urgency=low
 
   [ Sebastien Jan ]
