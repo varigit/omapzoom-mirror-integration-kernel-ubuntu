@@ -1,3 +1,16 @@
+linux-ti-omap4 (3.1.0-1282.7) oneiric; urgency=low
+
+  [ Sebastien Jan ]
+
+  * Config: switch to full configuration
+  * Config: fixes for modules
+
+  [ Upstream Kernel Changes ]
+
+  * hwspinlocks: disable runtime PM
+
+ -- Sebastien JAN <s-jan@ti.com>  Tue, 27 Dec 2011 14:56:39 +0100
+
 linux-ti-omap4 (3.1.0-1282.6) oneiric; urgency=low
 
   [ Sebastien Jan ]
