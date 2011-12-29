@@ -483,11 +483,12 @@ bool omapdss_hdmi_detect(struct omap_dss_device *dssdev)
 	mutex_lock(&hdmi.lock);
 
 	r = hdmi_runtime_get();
-	if (r)
+	if (r) {
+		r = 0; /* ie, disconnected */
 		goto out;
+	}
 
-	r = hdmi.ip_data.ops->detect(&hdmi.ip_data);
-	r = !(r == 1);
+	r = hdmi.ip_data.ops->detect(&hdmi.ip_data) == 1;
 	hdmi_runtime_put();
 
 out:
