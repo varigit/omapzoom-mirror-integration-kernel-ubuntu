@@ -1011,12 +1011,13 @@ static inline int ipu_pm_get_gpio(struct ipu_pm_object *handle,
 	pm_gpio_num = rcb_p->fill9;
 	retval = gpio_request(pm_gpio_num , "ducati-ss");
 	if (retval != 0) {
-		pr_err("%s %d Error providing gpio %d\n", __func__, __LINE__
-							, pm_gpio_num);
-		return PM_NO_GPIO;
+		pr_warn("%s %d Error providing gpio %d - continue anyway " \
+			"(conflict with another camera driver?)\n",
+			__func__, __LINE__, pm_gpio_num);
+	} else {
+		pr_debug("Providing gpio %d\n", pm_gpio_num);
+		params->pm_gpio_counter++;
 	}
-	pr_debug("Providing gpio %d\n", pm_gpio_num);
-	params->pm_gpio_counter++;
 
 	return PM_SUCCESS;
 }
@@ -1554,7 +1555,7 @@ static inline int ipu_pm_rel_gpio(struct ipu_pm_object *handle,
 	int pm_gpio_num;
 
 	if (!params->pm_gpio_counter) {
-		pr_err("%s %d No gpio requested\n", __func__, __LINE__);
+		pr_warn("%s %d No gpio requested\n", __func__, __LINE__);
 		return PM_NO_GPIO;
 	}
 
