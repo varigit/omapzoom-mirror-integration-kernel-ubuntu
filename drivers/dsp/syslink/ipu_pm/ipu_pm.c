@@ -1101,7 +1101,6 @@ static inline int ipu_pm_get_aux_clk(struct ipu_pm_object *handle,
 				     struct rcb_block *rcb_p,
 				     struct ipu_pm_params *params)
 {
-	u32 a_clk = 0;
 	int ret;
 	int pm_aux_clk_num;
 
@@ -1116,7 +1115,6 @@ static inline int ipu_pm_get_aux_clk(struct ipu_pm_object *handle,
 
 	if (AUX_CLK_USE_MASK & (1 << pm_aux_clk_num)) {
 		struct clk *aux_clk;
-		struct clk *aux_clk_src_ptr;
 
 		aux_clk = clk_get(NULL, aux_clk_name[pm_aux_clk_num]);
 		if (!aux_clk) {
@@ -1131,31 +1129,14 @@ static inline int ipu_pm_get_aux_clk(struct ipu_pm_object *handle,
 				aux_clk->usecount);
 		}
 
-		aux_clk_src_ptr = clk_get(NULL,
-			aux_clk_source_name[PER_DPLL_CLK]);
-		if (!aux_clk_src_ptr) {
-			pr_err("%s %d Unable to get aux_clk source %s\n"
-							, __func__, __LINE__
-					, aux_clk_source_name[PER_DPLL_CLK]);
-			return PM_NO_AUX_CLK;
-		}
-		ret = clk_set_parent(aux_clk, aux_clk_src_ptr);
-		if (ret) {
-			pr_err("%s %d Unable to set clk %s"
-				" as parent of aux_clk %s\n"
-				, __func__, __LINE__
-				, aux_clk_source_name[PER_DPLL_CLK]
-				, aux_clk_name[pm_aux_clk_num]);
-			return PM_NO_AUX_CLK;
-		}
+		if (clk_set_rate(aux_clk,
+			clk_round_rate(aux_clk, 24000000))) {
+				pr_err("%s %d Unable to set %s clk rate\n",
+					__func__, __LINE__,
+					aux_clk_name[pm_aux_clk_num]);
 
-		/* update divisor manually until API available */
-		a_clk = __raw_readl(AUX_CLK_REG(pm_aux_clk_num));
-		MASK_CLEAR_FIELD(a_clk, AUX_CLK_CLKDIV);
-		MASK_SET_FIELD(a_clk, AUX_CLK_CLKDIV, 0xA);
-
-		/* Enable and configure aux clock */
-		__raw_writel(a_clk, AUX_CLK_REG(pm_aux_clk_num));
+				return -EINVAL;
+		}
 
 		ret = clk_enable(aux_clk);
 		if (ret) {
