@@ -3273,7 +3273,8 @@ static void dispc_error_worker(struct work_struct *work)
 	spin_unlock_irqrestore(&dispc.irq_lock, flags);
 
 	if (errors & DISPC_IRQ_GFX_FIFO_UNDERFLOW) {
-		DSSERR("GFX_FIFO_UNDERFLOW, disabling GFX\n");
+		DSSERR("GFX_FIFO_UNDERFLOW, BUT NOT disabling GFX\n");
+#if 0
 		for (i = 0; i < omap_dss_get_num_overlays(); ++i) {
 			struct omap_overlay *ovl;
 			ovl = omap_dss_get_overlay(i);
@@ -3288,6 +3289,7 @@ static void dispc_error_worker(struct work_struct *work)
 				break;
 			}
 		}
+#endif
 	}
 
 	if (errors & DISPC_IRQ_VID1_FIFO_UNDERFLOW) {
@@ -3369,8 +3371,8 @@ static void dispc_error_worker(struct work_struct *work)
 		struct omap_overlay_manager *manager = NULL;
 		bool enable = false;
 
-		DSSERR("SYNC_LOST_DIGIT, disabling TV\n");
-
+		DSSERR("SYNC_LOST_DIGIT, BUT NOT disabling TV\n");
+#if 0
 		for (i = 0; i < omap_dss_get_num_overlay_managers(); ++i) {
 			struct omap_overlay_manager *mgr;
 			mgr = omap_dss_get_overlay_manager(i);
@@ -3402,6 +3404,7 @@ static void dispc_error_worker(struct work_struct *work)
 			if (enable)
 				dssdev->driver->enable(dssdev);
 		}
+#endif
 	}
 
 	if (errors & DISPC_IRQ_SYNC_LOST2) {
