@@ -1,3 +1,29 @@
+linux-ti-omap4 (3.1.0-1282.8) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * ipu-pm: clean and adapt clock set to new framework
+  * ipu-pm: do not fail on getting GPIO
+  * asoc sdp4430 introduce twl6040 platform card name
+  * dss move hdmi clock enable to start of rpm get
+  * staging drm correct kconfig dep
+  * force EMU clock on when PMU support present
+  * omap dss provide late suspend handler to solve failed early suspend
+    runtime pm
+  * omap dss test dss rpm disabled before blowing warning
+  * omap dss drm poll skip if early resume
+  * omap sr fix missing status load
+  * omap sr add return value to omap_sr_disable
+  * omap dvfs fail scale if smartreflex not happy to disable right then
+  * omap sr skip disable if rpm disabled as in early suspend
+  * omap dss manager dont apply if still suspended
+  * omap dss hdmi detect use correct polarity
+  * usb musb check runtime_pm get return on shutdown
+  * revert twl6030 enable all ints
+  * usb musb composite fix oops on rmmod
+
+ -- Sebastien JAN <s-jan@ti.com>  Fri, 06 Jan 2012 16:47:27 +0100
+
 linux-ti-omap4 (3.1.0-1282.7) oneiric; urgency=low
 
   [ Sebastien Jan ]
