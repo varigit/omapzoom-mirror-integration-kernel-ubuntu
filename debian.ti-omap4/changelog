@@ -1,3 +1,11 @@
+linux-ti-omap4 (3.0.0-1281.7) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * omap dss make gfx fifo underflow nonfatal
+
+ -- Sebastien JAN <s-jan@ti.com>  Mon, 09 Jan 2012 14:14:25 +0100
+
 linux-ti-omap4 (3.0.0-1281.6) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
