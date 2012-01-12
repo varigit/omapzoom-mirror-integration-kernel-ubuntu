@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.0.0-1281.8) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * omap4: add 4430 ES2.3 support
+  * ASoC: twl6040: Use consistent names for Headset path
+
+ -- Sebastien JAN <s-jan@ti.com>  Thu, 12 Jan 2012 14:29:56 +0100
+
 linux-ti-omap4 (3.0.0-1281.7) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
