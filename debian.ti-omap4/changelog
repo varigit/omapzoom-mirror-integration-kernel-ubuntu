@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.1.0-1282.9) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * omap4: add 4430 ES2.3 support
+  * ASoC: ABE - Fix L3 abort with Pulseaudio device capabilities check
+
+ -- Sebastien JAN <s-jan@ti.com>  Mon, 16 Jan 2012 10:34:38 +0100
+
 linux-ti-omap4 (3.1.0-1282.8) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
