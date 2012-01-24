@@ -1581,6 +1581,7 @@ EXPORT_SYMBOL vmlinux 0x1660c3e7	sock_i_uid
 EXPORT_SYMBOL vmlinux 0x16856d88	thermal_cooling_device_unregister
 EXPORT_SYMBOL vmlinux 0x168a5f61	heapbufmp_shared_mem_req
 EXPORT_SYMBOL vmlinux 0x16968230	omap_dsi_set_vc_id
+EXPORT_SYMBOL vmlinux 0x16b87d9e	twl6040_clear_bits
 EXPORT_SYMBOL vmlinux 0x16cc6d4c	dma_alloc_coherent
 EXPORT_SYMBOL vmlinux 0x16d2b753	__mod_zone_page_state
 EXPORT_SYMBOL vmlinux 0x16e6ef15	snd_card_file_remove
@@ -1750,6 +1751,7 @@ EXPORT_SYMBOL vmlinux 0x2075f5fe	dquot_quota_on
 EXPORT_SYMBOL vmlinux 0x20794ae6	do_SAK
 EXPORT_SYMBOL vmlinux 0x208db0d4	dev_uc_sync
 EXPORT_SYMBOL vmlinux 0x20a789ac	irq_set_chip_data
+EXPORT_SYMBOL vmlinux 0x20c36cd5	twl6040_set_pll
 EXPORT_SYMBOL vmlinux 0x20c6ac91	jbd2_journal_unlock_updates
 EXPORT_SYMBOL vmlinux 0x20c8674e	__scm_send
 EXPORT_SYMBOL vmlinux 0x20ce85af	tcp_sync_mss
@@ -1939,7 +1941,6 @@ EXPORT_SYMBOL vmlinux 0x2b4bb131	dquot_release
 EXPORT_SYMBOL vmlinux 0x2b581b42	set_blocksize
 EXPORT_SYMBOL vmlinux 0x2b5b9fd4	save_mount_options
 EXPORT_SYMBOL vmlinux 0x2b5c622b	dm_put_device
-EXPORT_SYMBOL vmlinux 0x2b63c376	twl6040_get_vibralr_status
 EXPORT_SYMBOL vmlinux 0x2b7290d0	blkdev_get
 EXPORT_SYMBOL vmlinux 0x2b74489d	inet_bind
 EXPORT_SYMBOL vmlinux 0x2b8a5e98	drm_open
@@ -2197,7 +2198,6 @@ EXPORT_SYMBOL vmlinux 0x3b02ad25	unlock_new_inode
 EXPORT_SYMBOL vmlinux 0x3b1dc2e8	serio_open
 EXPORT_SYMBOL vmlinux 0x3b2be3a4	block_write_full_page
 EXPORT_SYMBOL vmlinux 0x3b3016d3	cpufreq_unregister_notifier
-EXPORT_SYMBOL vmlinux 0x3b55849b	twl6040_reg_read
 EXPORT_SYMBOL vmlinux 0x3b62eb3b	icmp_send
 EXPORT_SYMBOL vmlinux 0x3b8c7eee	notify_send_event
 EXPORT_SYMBOL vmlinux 0x3b91f3af	snd_free_pages
@@ -2209,6 +2209,7 @@ EXPORT_SYMBOL vmlinux 0x3bc97d13	blk_complete_request
 EXPORT_SYMBOL vmlinux 0x3bd1b1f6	msecs_to_jiffies
 EXPORT_SYMBOL vmlinux 0x3bd28dd6	messageq_destroy
 EXPORT_SYMBOL vmlinux 0x3bdd0f94	v4l2_prio_change
+EXPORT_SYMBOL vmlinux 0x3bf35b44	twl6040_irq_exit
 EXPORT_SYMBOL vmlinux 0x3bfd3f81	uart_register_driver
 EXPORT_SYMBOL vmlinux 0x3c04efea	page_zero_new_buffers
 EXPORT_SYMBOL vmlinux 0x3c1924b9	_dev_info
@@ -2492,7 +2493,6 @@ EXPORT_SYMBOL vmlinux 0x4aea4791	__strncpy_from_user
 EXPORT_SYMBOL vmlinux 0x4afbe6e8	sharedregion_detach
 EXPORT_SYMBOL vmlinux 0x4afe9a77	scsi_partsize
 EXPORT_SYMBOL vmlinux 0x4b000278	mmc_remove_host
-EXPORT_SYMBOL vmlinux 0x4b34280c	twl6040_reg_write
 EXPORT_SYMBOL vmlinux 0x4b34fbf5	block_all_signals
 EXPORT_SYMBOL vmlinux 0x4b3b558d	xfrm_policy_alloc
 EXPORT_SYMBOL vmlinux 0x4b3c1a4c	blk_queue_segment_boundary
@@ -2501,7 +2501,6 @@ EXPORT_SYMBOL vmlinux 0x4b53437f	blk_execute_rq
 EXPORT_SYMBOL vmlinux 0x4b5a9232	blk_rq_init
 EXPORT_SYMBOL vmlinux 0x4b5fd49e	dm_kcopyd_do_callback
 EXPORT_SYMBOL vmlinux 0x4bae8e0d	generic_file_readonly_mmap
-EXPORT_SYMBOL vmlinux 0x4bc677fa	twl6040_set_bits
 EXPORT_SYMBOL vmlinux 0x4bc96635	ifla_policy
 EXPORT_SYMBOL vmlinux 0x4bca80c6	con_set_default_unimap
 EXPORT_SYMBOL vmlinux 0x4bfca474	drm_mm_put_block
@@ -2964,7 +2963,6 @@ EXPORT_SYMBOL vmlinux 0x6683ef5d	v4l2_subdev_g_ext_ctrls
 EXPORT_SYMBOL vmlinux 0x668da8d5	zlib_inflateIncomp
 EXPORT_SYMBOL vmlinux 0x6699b4a8	v4l2_try_ext_ctrls
 EXPORT_SYMBOL vmlinux 0x669dd28a	posix_acl_from_xattr
-EXPORT_SYMBOL vmlinux 0x66a996fc	twl6040_power
 EXPORT_SYMBOL vmlinux 0x66bb5562	vfs_statfs
 EXPORT_SYMBOL vmlinux 0x66d0ee54	vfsmount_lock_global_unlock
 EXPORT_SYMBOL vmlinux 0x66df1ca2	ethtool_invalid_flags
@@ -2997,7 +2995,6 @@ EXPORT_SYMBOL vmlinux 0x68a5d878	account_page_writeback
 EXPORT_SYMBOL vmlinux 0x68af24a0	omap_abe_set_debug_trace
 EXPORT_SYMBOL vmlinux 0x68b5d3ad	request_key_with_auxdata
 EXPORT_SYMBOL vmlinux 0x68c5ac29	xfrm_spd_getinfo
-EXPORT_SYMBOL vmlinux 0x68e765ef	twl6040_get_sysclk
 EXPORT_SYMBOL vmlinux 0x68f1abe5	flex_array_free_parts
 EXPORT_SYMBOL vmlinux 0x68fcc109	dquot_operations
 EXPORT_SYMBOL vmlinux 0x69269d35	xfrm_register_mode
@@ -3152,7 +3149,6 @@ EXPORT_SYMBOL vmlinux 0x71d41b66	dev_addr_flush
 EXPORT_SYMBOL vmlinux 0x71eebc17	devm_ioport_unmap
 EXPORT_SYMBOL vmlinux 0x71fdd46a	snd_ctl_free_one
 EXPORT_SYMBOL vmlinux 0x720692de	xfrm_policy_insert
-EXPORT_SYMBOL vmlinux 0x721817eb	twl6040_clear_bits
 EXPORT_SYMBOL vmlinux 0x721b1851	skip_spaces
 EXPORT_SYMBOL vmlinux 0x722bfaa8	nameserver_get_uint32
 EXPORT_SYMBOL vmlinux 0x7234eafb	otg_state_string
@@ -3500,6 +3496,7 @@ EXPORT_SYMBOL vmlinux 0x85df9b6c	strsep
 EXPORT_SYMBOL vmlinux 0x85e37320	dquot_scan_active
 EXPORT_SYMBOL vmlinux 0x85e7deb2	iov_iter_fault_in_readable
 EXPORT_SYMBOL vmlinux 0x86240806	block_write_full_page_endio
+EXPORT_SYMBOL vmlinux 0x862d99eb	twl6040_get_vibralr_status
 EXPORT_SYMBOL vmlinux 0x865029ac	__hw_addr_sync
 EXPORT_SYMBOL vmlinux 0x8664f62e	cpufreq_update_policy
 EXPORT_SYMBOL vmlinux 0x86759fa4	omapdss_sdi_display_enable
@@ -3512,7 +3509,6 @@ EXPORT_SYMBOL vmlinux 0x86a0bfd5	simple_lookup
 EXPORT_SYMBOL vmlinux 0x86a4889a	kmalloc_order_trace
 EXPORT_SYMBOL vmlinux 0x86b67f80	seq_read
 EXPORT_SYMBOL vmlinux 0x86baf651	inet_csk_reset_keepalive_timer
-EXPORT_SYMBOL vmlinux 0x86be3107	twl6040_get_pll
 EXPORT_SYMBOL vmlinux 0x86bfc753	scsi_unblock_requests
 EXPORT_SYMBOL vmlinux 0x86cb7b28	init_timer_key
 EXPORT_SYMBOL vmlinux 0x86cc646d	vm_insert_mixed
@@ -3599,7 +3595,6 @@ EXPORT_SYMBOL vmlinux 0x8c34c0f7	inode_init_owner
 EXPORT_SYMBOL vmlinux 0x8c43272b	ida_simple_get
 EXPORT_SYMBOL vmlinux 0x8c4d6523	omap_dma_chain_a_transfer
 EXPORT_SYMBOL vmlinux 0x8c5ced4c	snd_jack_set_parent
-EXPORT_SYMBOL vmlinux 0x8c89d616	twl6040_irq_init
 EXPORT_SYMBOL vmlinux 0x8ca9ca1e	drm_gem_private_object_init
 EXPORT_SYMBOL vmlinux 0x8cb486eb	mod_timer_pinned
 EXPORT_SYMBOL vmlinux 0x8cb6020a	skb_store_bits
@@ -3614,6 +3609,7 @@ EXPORT_SYMBOL vmlinux 0x8d2a330a	journal_init_dev
 EXPORT_SYMBOL vmlinux 0x8d3b861f	tcf_exts_change
 EXPORT_SYMBOL vmlinux 0x8d3dc0cd	gatehwspinlock_locks_init
 EXPORT_SYMBOL vmlinux 0x8d41b2bf	snd_device_register
+EXPORT_SYMBOL vmlinux 0x8d4dc19e	twl6040_set_bits
 EXPORT_SYMBOL vmlinux 0x8d551bef	sysctl_tcp_rmem
 EXPORT_SYMBOL vmlinux 0x8d57964c	omap_abe_use_compensated_gain
 EXPORT_SYMBOL vmlinux 0x8d612109	kernel_sock_shutdown
@@ -3896,6 +3892,7 @@ EXPORT_SYMBOL vmlinux 0x9d915c42	sock_no_setsockopt
 EXPORT_SYMBOL vmlinux 0x9dc25a34	drm_sman_owner_clean
 EXPORT_SYMBOL vmlinux 0x9dcb5e4b	__xfrm_init_state
 EXPORT_SYMBOL vmlinux 0x9de340be	simple_rmdir
+EXPORT_SYMBOL vmlinux 0x9de53592	twl6040_get_sysclk
 EXPORT_SYMBOL vmlinux 0x9dfe9460	kobject_set_name
 EXPORT_SYMBOL vmlinux 0x9e0c711d	vzalloc_node
 EXPORT_SYMBOL vmlinux 0x9e12a7c1	register_sound_mixer
@@ -4061,7 +4058,6 @@ EXPORT_SYMBOL vmlinux 0xa7875852	simple_transaction_read
 EXPORT_SYMBOL vmlinux 0xa78962fc	__inet6_hash
 EXPORT_SYMBOL vmlinux 0xa78aef13	lirc_dev_fop_ioctl
 EXPORT_SYMBOL vmlinux 0xa78ba710	mii_nway_restart
-EXPORT_SYMBOL vmlinux 0xa797553b	twl6040_set_pll
 EXPORT_SYMBOL vmlinux 0xa7a9d6af	abe_write_pdmdl_offset
 EXPORT_SYMBOL vmlinux 0xa7b57bf1	tcf_action_dump_1
 EXPORT_SYMBOL vmlinux 0xa7b87e63	generic_file_aio_write
@@ -4259,6 +4255,7 @@ EXPORT_SYMBOL vmlinux 0xb628f715	files_lglock_local_lock
 EXPORT_SYMBOL vmlinux 0xb62bb291	omap4460plus_scm_show_temp_max
 EXPORT_SYMBOL vmlinux 0xb63148fd	nameserver_remove_entry
 EXPORT_SYMBOL vmlinux 0xb63d2514	messageq_params_init
+EXPORT_SYMBOL vmlinux 0xb6523def	twl6040_power
 EXPORT_SYMBOL vmlinux 0xb652a71b	kernel_listen
 EXPORT_SYMBOL vmlinux 0xb678366f	int_sqrt
 EXPORT_SYMBOL vmlinux 0xb678cac3	skb_free_datagram
@@ -4327,6 +4324,7 @@ EXPORT_SYMBOL vmlinux 0xbae8b0f8	dma_mmap_coherent
 EXPORT_SYMBOL vmlinux 0xbaffb11e	netif_skb_features
 EXPORT_SYMBOL vmlinux 0xbb167766	fb_var_to_videomode
 EXPORT_SYMBOL vmlinux 0xbb189cad	disallow_signal
+EXPORT_SYMBOL vmlinux 0xbb20144e	twl6040_irq_init
 EXPORT_SYMBOL vmlinux 0xbb324f08	video_devdata
 EXPORT_SYMBOL vmlinux 0xbb5d0f87	give_up_console
 EXPORT_SYMBOL vmlinux 0xbb5d343d	xfrm_get_acqseq
@@ -4498,6 +4496,7 @@ EXPORT_SYMBOL vmlinux 0xc52f5714	fb_videomode_to_var
 EXPORT_SYMBOL vmlinux 0xc5332ff7	bio_clone
 EXPORT_SYMBOL vmlinux 0xc5536a80	tcf_destroy_chain
 EXPORT_SYMBOL vmlinux 0xc56d6e08	write_cache_pages
+EXPORT_SYMBOL vmlinux 0xc56e3d7b	twl6040_reg_read
 EXPORT_SYMBOL vmlinux 0xc570d80d	drm_connector_property_get_value
 EXPORT_SYMBOL vmlinux 0xc5a37aa8	flow_cache_lookup
 EXPORT_SYMBOL vmlinux 0xc5cbc6b2	serio_rescan
@@ -4541,6 +4540,7 @@ EXPORT_SYMBOL vmlinux 0xc840a460	jbd2_trans_will_send_data_barrier
 EXPORT_SYMBOL vmlinux 0xc84a0a7e	seq_hlist_start_rcu
 EXPORT_SYMBOL vmlinux 0xc84d4510	dev_ethtool_get_settings
 EXPORT_SYMBOL vmlinux 0xc8599b01	generic_splice_sendpage
+EXPORT_SYMBOL vmlinux 0xc86257f3	twl6040_get_pll
 EXPORT_SYMBOL vmlinux 0xc863d4e4	scsi_mode_sense
 EXPORT_SYMBOL vmlinux 0xc86a546a	cpu_present_mask
 EXPORT_SYMBOL vmlinux 0xc86baa7c	corgibl_limit_intensity
@@ -4775,7 +4775,6 @@ EXPORT_SYMBOL vmlinux 0xd6a31fab	drm_irq_install
 EXPORT_SYMBOL vmlinux 0xd6a7ff61	abe_set_sequence_time_accuracy
 EXPORT_SYMBOL vmlinux 0xd6b4b778	blk_init_allocated_queue
 EXPORT_SYMBOL vmlinux 0xd6b8e852	request_threaded_irq
-EXPORT_SYMBOL vmlinux 0xd6bb970c	twl6040_irq_exit
 EXPORT_SYMBOL vmlinux 0xd6ca42f9	drm_kms_helper_poll_disable
 EXPORT_SYMBOL vmlinux 0xd6d056af	__seq_open_private
 EXPORT_SYMBOL vmlinux 0xd6ee688f	vmalloc
@@ -5267,6 +5266,7 @@ EXPORT_SYMBOL vmlinux 0xf57ffaa1	devm_request_threaded_irq
 EXPORT_SYMBOL vmlinux 0xf598ba23	drm_property_create
 EXPORT_SYMBOL vmlinux 0xf5b20eaa	fb_set_suspend
 EXPORT_SYMBOL vmlinux 0xf5c05914	generic_segment_checks
+EXPORT_SYMBOL vmlinux 0xf5c55ba5	twl6040_reg_write
 EXPORT_SYMBOL vmlinux 0xf5c9012e	timespec_trunc
 EXPORT_SYMBOL vmlinux 0xf5cf326a	param_ops_short
 EXPORT_SYMBOL vmlinux 0xf5d0b2c6	messageq_get

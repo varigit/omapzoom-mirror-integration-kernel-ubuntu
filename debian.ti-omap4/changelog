@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.1.0-1282.10) oneiric; urgency=low
+
+  [ Upstream Kernel Changes ]
+
+  * omap4: fix omap4430 ES2.2 recognition
+  * ASoC: ABE: disable 16bits support on MM_UL path
+
+ -- Sebastien JAN <s-jan@ti.com>  Tue, 24 Jan 2012 15:49:25 +0100
+
 linux-ti-omap4 (3.1.0-1282.9) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
