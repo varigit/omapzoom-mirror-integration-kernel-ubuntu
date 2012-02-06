@@ -92,7 +92,7 @@ static void debug_writel(unsigned long val)
 	 * Texas Instrument secure monitor api to modify the
 	 * PL310 Debug Control Register.
 	 */
-	omap_smc1(0x100, val);
+	omap_smc1(0x100, (val | 0x02));
 }
 #else
 /* Optimised out for non-errata case */
@@ -369,6 +369,7 @@ void __init l2x0_init(void __iomem *base, __u32 aux_val, __u32 aux_mask)
 		/* l2x0 controller is disabled */
 		writel_relaxed(aux, l2x0_base + L2X0_AUX_CTRL);
 
+		debug_writel(0x02);
 		l2x0_inv_all();
 
 		/* enable L2X0 */
