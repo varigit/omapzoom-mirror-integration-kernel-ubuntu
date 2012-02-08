@@ -1,3 +1,11 @@
+linux-ti-omap4 (2.6.35-993.5) maverick; urgency=low
+
+  * ARM: 7161/1: errata: no automatic store buffer drain
+  * enable CONFIG_PL310_ERRATA_769419
+  * VFL2 GFX: fix timeout when waiting for frame to unlock
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 09 Feb 2012 16:13:23 +0100
+
 linux-ti-omap4 (2.6.35-993.4) maverick; urgency=low
 
   * Change tiler_mmap from uncached to writecombine
