@@ -466,6 +466,7 @@ ieee802154
 ifb
 iforce
 ili9320
+imon
 inexio
 inftl
 int51x1
@@ -524,7 +525,9 @@ iptable_raw
 ipw
 ipx
 ir-jvc-decoder
+ir-kbd-i2c
 ir-lirc-codec
+ir-mce_kbd-decoder
 ir-nec-decoder
 ir-rc5-decoder
 ir-rc5-sz-decoder
@@ -605,6 +608,15 @@ libiscsi
 libiscsi_tcp
 lightning
 linear
+lirc_dev
+lirc_igorplugusb
+lirc_imon
+lirc_parallel
+lirc_sasem
+lirc_serial
+lirc_sir
+lirc_ttusbir
+lirc_zilog
 lis3lv02d
 lis3lv02d_i2c
 lis3lv02d_spi
@@ -660,6 +672,7 @@ max7359_keypad
 max8660
 mb86a20s
 mc44s803
+mceusb
 mcp2120-sir
 mcp251x
 mcs5000_ts
@@ -898,6 +911,7 @@ rc-behold-columbus
 rc-budget-ci-old
 rc-cinergy
 rc-cinergy-1400
+rc-core
 rc-dib0700-nec
 rc-dib0700-rc5
 rc-digitalnow-tinytwin
@@ -927,6 +941,7 @@ rc-kworld-plus-tv-analog
 rc-leadtek-y04g0051
 rc-lirc
 rc-lme2510
+rc-loopback
 rc-manli
 rc-msi-digivox-ii
 rc-msi-digivox-iii
@@ -969,6 +984,7 @@ rc-winfast
 rc-winfast-usbii-deluxe
 realtek
 redboot
+redrat3
 reed_solomon
 reiserfs
 rfcomm
@@ -1209,6 +1225,7 @@ stir4200
 stkwebcam
 stowaway
 stp
+streamzap
 stv0288
 stv0297
 stv0299

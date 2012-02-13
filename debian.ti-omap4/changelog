@@ -1,3 +1,25 @@
+linux-ti-omap4 (3.1.0-1282.11) oneiric; urgency=low
+
+  [ Sebastien Jan ]
+
+  * Config: enable staging lirc modules
+  * Config: Enable more IR devices
+  * Config: enable WA for HW errata 769419
+  * Config: set LIRC and RC_CORE as modules
+
+  [ Upstream Kernel Changes ]
+
+  * OMAP4: HDMI: Use generated audio MCLK when supported
+  * ASoC: sdp4430: Add vaux2 regulator for AV Switch
+  * ARM: 7161/1: errata: no automatic store buffer drain
+  * Config: enable WA for HW errata 769419
+
+  [ Xavier Boudet ]
+
+  * Config: enable NL80211_TESTMODE for WLAN calibration
+
+ -- Sebastien JAN <s-jan@ti.com>  Mon, 13 Feb 2012 13:28:45 +0100
+
 linux-ti-omap4 (3.1.0-1282.10) oneiric; urgency=low
 
   [ Upstream Kernel Changes ]
