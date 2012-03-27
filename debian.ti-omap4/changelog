@@ -1,3 +1,15 @@
+linux-ti-omap4 (3.3.0-1481.17) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.3.0-1481.17
+
+  [ Rob Clark ]
+
+  * dma-buf patches
+
+ -- Xavier Boudet <x-boudet@ti.com>  Tue, 27 Mar 2012 09:04:01 +0200
+
 linux-ti-omap4 (3.3.0-1481.16) precise; urgency=low
 
   [ Xavier Boudet ]
