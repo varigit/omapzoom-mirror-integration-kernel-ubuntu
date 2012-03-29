@@ -4152,7 +4152,6 @@ EXPORT_SYMBOL vmlinux 0x8a99a016	mempool_free_slab
 EXPORT_SYMBOL vmlinux 0x8aa3d053	dcache_dir_close
 EXPORT_SYMBOL vmlinux 0x8af256e4	request_key_async_with_auxdata
 EXPORT_SYMBOL vmlinux 0x8b1bd875	scsi_command_normalize_sense
-EXPORT_SYMBOL vmlinux 0x8b425b5a	omap_gem_get_pages
 EXPORT_SYMBOL vmlinux 0x8b494b4c	idr_replace
 EXPORT_SYMBOL vmlinux 0x8b4b2ac5	ihold
 EXPORT_SYMBOL vmlinux 0x8b618d08	overflowuid
@@ -5581,6 +5580,7 @@ EXPORT_SYMBOL vmlinux 0xe5c78a99	do_blank_screen
 EXPORT_SYMBOL vmlinux 0xe5dcd60d	__init_rwsem
 EXPORT_SYMBOL vmlinux 0xe5e7a2a9	ip_getsockopt
 EXPORT_SYMBOL vmlinux 0xe5ed5467	xfrm_policy_walk_init
+EXPORT_SYMBOL vmlinux 0xe6005f48	omap_gem_get_pages
 EXPORT_SYMBOL vmlinux 0xe63025e4	lib80211_unregister_crypto_ops
 EXPORT_SYMBOL vmlinux 0xe647cb99	napi_gro_flush
 EXPORT_SYMBOL vmlinux 0xe64b64cf	xfrm4_rcv

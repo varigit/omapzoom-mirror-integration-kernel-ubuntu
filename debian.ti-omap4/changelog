@@ -1,3 +1,16 @@
+linux-ti-omap4 (3.3.0-1481.18) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.3.0-1481.18
+  * OMAP4460: Enable half L2 cache on 4460 ES1.0
+
+  [ Rob Clark ]
+
+  * staging: drm/omap: dmabuf/prime support
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 29 Mar 2012 09:04:01 +0200
+
 linux-ti-omap4 (3.3.0-1481.17) precise; urgency=low
 
   [ Xavier Boudet ]

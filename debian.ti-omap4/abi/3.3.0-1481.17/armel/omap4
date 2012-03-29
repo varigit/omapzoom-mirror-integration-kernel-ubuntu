@@ -4829,7 +4829,6 @@ EXPORT_SYMBOL vmlinux 0xb373aa2d	input_set_keycode
 EXPORT_SYMBOL vmlinux 0xb37791ea	pneigh_lookup
 EXPORT_SYMBOL vmlinux 0xb3a307c6	si_meminfo
 EXPORT_SYMBOL vmlinux 0xb3bc0910	sock_no_mmap
-EXPORT_SYMBOL vmlinux 0xb3d89801	omap_gem_get_pages
 EXPORT_SYMBOL vmlinux 0xb3f6bb5d	drm_core_ioremap
 EXPORT_SYMBOL vmlinux 0xb3faf699	file_update_time
 EXPORT_SYMBOL vmlinux 0xb406a288	down_killable
@@ -6003,6 +6002,7 @@ EXPORT_SYMBOL vmlinux 0xfe769456	unregister_netdevice_notifier
 EXPORT_SYMBOL vmlinux 0xfe7a82af	omap_dss_get_overlay_manager
 EXPORT_SYMBOL vmlinux 0xfe7c4287	nr_cpu_ids
 EXPORT_SYMBOL vmlinux 0xfe819743	iov_iter_copy_from_user_atomic
+EXPORT_SYMBOL vmlinux 0xfe8761e0	omap_gem_get_pages
 EXPORT_SYMBOL vmlinux 0xfe9a5f1a	__blk_end_request_cur
 EXPORT_SYMBOL vmlinux 0xfea7f91e	__cleancache_flush_fs
 EXPORT_SYMBOL vmlinux 0xfeb5235c	jbd2_journal_set_triggers
