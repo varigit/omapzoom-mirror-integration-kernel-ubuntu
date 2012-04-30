@@ -1,3 +1,13 @@
+linux-ti-omap4 (3.3.0-1482.4) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.3.0-1482.4
+  * omaprpc patch
+  * fix cpufreq driver
+
+ -- Xavier Boudet <x-boudet@ti.com>  Mon, 30 Apr 2012 15:42:41 +0200
+
 linux-ti-omap4 (3.3.0-1482.3) precise; urgency=low
 
   [ Xavier Boudet ]
