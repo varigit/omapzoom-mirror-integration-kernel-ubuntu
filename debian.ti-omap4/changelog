@@ -1,3 +1,23 @@
+linux-ti-omap4 (3.3.0-1482.6) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.3.0-1482.6
+  * fix SmartReflex
+  * Add dce patch
+  * Update config including disable CPU_IDLE
+
+ -- Xavier Boudet <x-boudet@ti.com>  Mon, 14 May 2012 13:22:41 +0200
+
+linux-ti-omap4 (3.3.0-1482.5) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.3.0-1482.5
+  * Cancelled
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 10 May 2012 15:22:41 +0200
+
 linux-ti-omap4 (3.3.0-1482.4) precise; urgency=low
 
   [ Xavier Boudet ]
