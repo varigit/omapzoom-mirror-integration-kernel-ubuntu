@@ -1960,10 +1960,12 @@ wimax
 wire
 wl1273-core
 wl12xx
-wl12xx_sdio
 wl3501_cs
 wlags49_h25_cs
 wlags49_h2_cs
+wlcore
+wlcore_sdio
+wlcore_spi
 wm831x-dcdc
 wm831x-isink
 wm831x-ldo
