@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.4.0-1484.6) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1484.6
+  * Generate ABI data for armel
+
+ -- Xavier Boudet <x-boudet@ti.com>  Wed, 04 July 2012 10:22:00 +0200
+
 linux-ti-omap4 (3.4.0-1484.5) precise; urgency=low
 
   [ Guillaume Aubertin ]
