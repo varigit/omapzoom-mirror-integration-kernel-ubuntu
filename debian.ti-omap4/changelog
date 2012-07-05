@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.4.0-1484.7) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1484.7
+  * Fix LP build issue - add libnewt-dev dependency
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 05 July 2012 09:37:00 +0200
+
 linux-ti-omap4 (3.4.0-1484.6) precise; urgency=low
 
   [ Xavier Boudet ]
