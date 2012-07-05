@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.4.0-1484.9) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1484.9
+  * Fix LP build issue - add pkg-config and flex to build dependencies
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 05 July 2012 18:07:00 +0200
+
 linux-ti-omap4 (3.4.0-1484.8) precise; urgency=low
 
   [ Xavier Boudet ]
