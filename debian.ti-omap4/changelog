@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.4.0-1484.10) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1484.10
+  * Fix LP build issue - add bison and gtk2-dev to build dependencies
+
+ -- Xavier Boudet <x-boudet@ti.com>  Fri, 06 July 2012 08:53:00 +0200
+
 linux-ti-omap4 (3.4.0-1484.9) precise; urgency=low
 
   [ Xavier Boudet ]
