@@ -896,13 +896,13 @@ EXPORT_SYMBOL drivers/remoteproc/remoteproc 0xc4ffe981	rproc_vq_interrupt
 EXPORT_SYMBOL drivers/remoteproc/remoteproc 0xf0aab65b	rproc_pa_to_da
 EXPORT_SYMBOL drivers/rpmsg/rpmsg_resmgr 0x06a12fb8	rprm_resource_register
 EXPORT_SYMBOL drivers/rpmsg/rpmsg_resmgr 0xd5aabfb8	rprm_resource_unregister
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x4358a6a4	rpmsg_destroy_ept
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x4ff44f04	rpmsg_create_ept
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x51ec3641	rpmsg_send_offchannel_raw
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x64b7ff00	rpmsg_create_channel
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x67148638	unregister_rpmsg_driver
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x7276892e	register_rpmsg_driver
-EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0xa3b42a64	get_virtproc_id
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x01fa5348	rpmsg_destroy_ept
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x095ba7dd	rpmsg_create_channel
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x3b696af7	rpmsg_create_ept
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x827a26e3	register_rpmsg_driver
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0x9e4e40cb	rpmsg_send_offchannel_raw
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0xb9915c10	unregister_rpmsg_driver
+EXPORT_SYMBOL drivers/rpmsg/virtio_rpmsg_bus 0xe2603cd1	get_virtproc_id
 EXPORT_SYMBOL drivers/scsi/fcoe/libfcoe 0x1c58c5ad	fcoe_transport_detach
 EXPORT_SYMBOL drivers/scsi/fcoe/libfcoe 0x2f003b90	fcoe_ctlr_link_down
 EXPORT_SYMBOL drivers/scsi/fcoe/libfcoe 0x36a9a9bb	fcoe_ctlr_init
@@ -2483,7 +2483,6 @@ EXPORT_SYMBOL vmlinux 0x1f5944a3	nf_ip_checksum
 EXPORT_SYMBOL vmlinux 0x1f7b6b63	seq_bitmap
 EXPORT_SYMBOL vmlinux 0x1f8337b4	generic_pipe_buf_confirm
 EXPORT_SYMBOL vmlinux 0x1fb9ff3e	qdisc_tree_decrease_qlen
-EXPORT_SYMBOL vmlinux 0x1fc96ff7	omap_dss_get_overlay
 EXPORT_SYMBOL vmlinux 0x1fd07fff	kdb_grepping_flag
 EXPORT_SYMBOL vmlinux 0x1fd3150d	iput
 EXPORT_SYMBOL vmlinux 0x1fe9853b	netif_receive_skb
@@ -4103,6 +4102,7 @@ EXPORT_SYMBOL vmlinux 0x81d10f5f	trace_seq_putc
 EXPORT_SYMBOL vmlinux 0x81db6ebb	xz_dec_reset
 EXPORT_SYMBOL vmlinux 0x81de609d	kmap_high
 EXPORT_SYMBOL vmlinux 0x81f52bbf	ps2_cmd_aborted
+EXPORT_SYMBOL vmlinux 0x81f7d641	omap_dss_get_overlay
 EXPORT_SYMBOL vmlinux 0x82034bdc	posix_acl_to_xattr
 EXPORT_SYMBOL vmlinux 0x82072614	tasklet_kill
 EXPORT_SYMBOL vmlinux 0x8211c711	hostap_get_porttype
