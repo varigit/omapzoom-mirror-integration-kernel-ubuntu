@@ -1,11 +1,10 @@
-linux-ti-omap4 (3.4.0-1485.3) precise; urgency=low
+linux-ti-omap4 (3.4.0-1485.4) precise; urgency=low
 
   [ Xavier Boudet ]
 
-  * UBUNTU: version 3.4.0-1485.3
-  * Smart Reflex 1.5 patches - WIP
-  * rpmsg/remoteproc upstream patches
-  * omaprpc patches
+  * UBUNTU: version 3.4.0-1485.4
+  * tilt-3.4 alignment
+  * Debianization update
 
  -- Xavier Boudet <x-boudet@ti.com>  Thu, 19 July 2012 18:26:01 +0200
 
