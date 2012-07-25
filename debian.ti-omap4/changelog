@@ -1,3 +1,13 @@
+linux-ti-omap4 (3.4.0-1485.5) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1485.5
+  * dce update
+  * off mode config
+
+ -- Xavier Boudet <x-boudet@ti.com>  Wed, 25 July 2012 18:22:01 +0200
+
 linux-ti-omap4 (3.4.0-1485.4) precise; urgency=low
 
   [ Xavier Boudet ]
