@@ -1,3 +1,12 @@
+linux-ti-omap4 (3.4.0-1485.7) precise; urgency=low
+
+  [ Xavier Boudet ]
+
+  * UBUNTU: version 3.4.0-1485.7
+  * USB mass_storage hack v2
+
+ -- Xavier Boudet <x-boudet@ti.com>  Thu, 26 July 2012 17:23:01 +0200
+
 linux-ti-omap4 (3.4.0-1485.6) precise; urgency=low
 
   [ Xavier Boudet ]

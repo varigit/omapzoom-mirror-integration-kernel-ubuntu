@@ -7225,8 +7225,8 @@ EXPORT_SYMBOL_GPL drivers/usb/misc/ftdi-elan 0x8c0e9acb	usb_ftdi_elan_write_pcim
 EXPORT_SYMBOL_GPL drivers/usb/misc/ftdi-elan 0x96105737	usb_ftdi_elan_edset_empty
 EXPORT_SYMBOL_GPL drivers/usb/misc/ftdi-elan 0xd92eb7bf	ftdi_elan_gone_away
 EXPORT_SYMBOL_GPL drivers/usb/misc/ftdi-elan 0xfa2a12f0	usb_ftdi_elan_edset_flush
-EXPORT_SYMBOL_GPL drivers/usb/musb/musb_hdrc 0x2e36cae3	musb_dma_completion
-EXPORT_SYMBOL_GPL drivers/usb/musb/musb_hdrc 0x659d42ea	musb_interrupt
+EXPORT_SYMBOL_GPL drivers/usb/musb/musb_hdrc 0xf0fe8798	musb_dma_completion
+EXPORT_SYMBOL_GPL drivers/usb/musb/musb_hdrc 0xf22c04fc	musb_interrupt
 EXPORT_SYMBOL_GPL drivers/usb/serial/usbserial 0x0c228cca	usb_serial_disconnect
 EXPORT_SYMBOL_GPL drivers/usb/serial/usbserial 0x186fc254	usb_serial_generic_throttle
 EXPORT_SYMBOL_GPL drivers/usb/serial/usbserial 0x19d7db67	usb_serial_generic_disconnect
